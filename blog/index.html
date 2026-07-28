@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Cookie consent. Must be the first thing in head, above the Google tag.
+       Sets the Consent Mode v2 defaults itself. Same one line on every page. -->
+  <script src="/consent.js"></script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Field Notes — UK Warehouse Operations | PainKiller Consulting</title>
@@ -113,6 +117,8 @@
     .footer-contact a{border-bottom:1px solid var(--rule);}
     .footer-bottom{border-top:1px solid var(--rule);margin-top:40px;padding-top:24px;font-size:0.75rem;color:var(--ink-light);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;}
     .footer-legal{display:flex;gap:20px;}
+    .footer-legal button{font:inherit;color:inherit;background:none;border:none;padding:0;cursor:pointer;}
+    .footer-legal button:hover{color:var(--ink);}
 
     @media(max-width:900px){
       .nav-links{display:none;}.nav-hamburger{display:flex;}
@@ -422,6 +428,8 @@
         <a href="../privacy.html">Privacy</a>
         <a href="../terms.html">Terms</a>
         <a href="../cookies.html">Cookies</a>
+        <!-- Reopens the consent panel. Withdrawal must be as easy as consent. -->
+        <button type="button" data-cookie-settings>Cookie settings</button>
       </div>
     </div>
   </div>
