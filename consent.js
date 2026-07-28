@@ -1,29 +1,26 @@
 /* ==========================================================================
    PainKiller Consulting cookie consent (UK GDPR / PECR + EU GDPR)
-   Wired to Google Consent Mode v2. No dependencies. Self-contained.
+   Google Consent Mode v2. No dependencies. Self-contained.
 
-   HOW TO INSTALL, on EVERY page of the site:
+   INSTALL, one line, on every page:
 
-   1. In <head>, BEFORE any Google tag, paste the defaults block. It must run
-      first and must not be deferred, or tags fire before consent is known:
+     <script src="/consent.js"></script>
 
-        <script>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){ dataLayer.push(arguments); }
-          gtag('consent','default',{
-            ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied',
-            analytics_storage:'denied', functionality_storage:'denied',
-            personalization_storage:'denied', security_storage:'granted',
-            wait_for_update:500
-          });
-          gtag('set','ads_data_redaction',true);
-          gtag('set','url_passthrough',true);
-        </script>
+   Put it as the FIRST thing inside <head>, above the existing Google tag.
+   That is the only rule. The leading slash matters so the same line works in
+   /blog/ as it does at the root.
 
-   2. Then your GA4 or GTM snippet.
-   3. Then, anywhere before </body>:  <script src="consent.js" defer></script>
-   4. Give any "manage cookies" control  data-cookie-settings  and it reopens
-      the panel. Required: consent must be as easy to withdraw as to give.
+   It is loaded synchronously and on purpose: the consent defaults have to be
+   set before any Google tag runs, or tags fire before consent is known. The
+   file is ~16KB from your own domain, so the cost is negligible. The banner
+   itself is built later, on DOMContentLoaded, so it never blocks rendering.
+
+   Nothing else is needed. This file sets the Consent Mode defaults itself,
+   replays a returning visitor's stored choice before the first pageview, shows
+   the banner, and handles the preference centre.
+
+   Any element given  data-cookie-settings  reopens the panel. Required:
+   consent must be as easy to withdraw as it is to give.
 
    COMPLIANCE NOTES, deliberate choices:
    - Nothing non-essential runs until consent. Defaults are denied.
@@ -39,6 +36,13 @@
    ========================================================================== */
 (function () {
   "use strict";
+
+  /* Safe against double inclusion. This flag MUST be set at parse time, not
+     inside init(): both <script> tags execute while the document is still
+     parsing, so a guard that waits for DOMContentLoaded fires too late and you
+     get two banners. */
+  if (window.__pkConsentLoaded) return;
+  window.__pkConsentLoaded = true;
 
   var COOKIE_NAME      = "pk_consent";
   var CONSENT_VERSION  = 1;
@@ -98,7 +102,8 @@
     } catch (e) { return null; }
   }
 
-  /* ---------------- Consent Mode v2 ---------------- */
+  /* ---------------- Consent Mode v2 ----------------
+     Runs the moment this file is parsed, before any Google tag below it. */
   function gtagSafe() {
     window.dataLayer = window.dataLayer || [];
     if (typeof window.gtag !== "function") {
@@ -327,12 +332,7 @@
     buildBanner();
     buildModal();
 
-    var stored = readStore();
-    if (stored) {
-      pushConsent(stored.choices);   // re-assert on every page load
-    } else {
-      showBanner();
-    }
+    if (!readStore() && !optedOutByBrowser()) showBanner();   // consent already replayed at parse time
 
     document.addEventListener("click", function (e) {
       var t = e.target.closest ? e.target.closest("[data-cookie-settings]") : null;
@@ -342,6 +342,44 @@
     window.pkConsent = { open: openModal, get: readStore };
   }
 
+  /* ---- parse-time: defaults first, then replay any stored choice ----
+     Both must happen before the Google tag runs, so they cannot wait for
+     DOMContentLoaded. A returning visitor's consent therefore applies to the
+     very first pageview rather than the second. */
+  (function primeConsentMode() {
+    var g = gtagSafe();
+    g("consent", "default", {
+      ad_storage:              "denied",
+      ad_user_data:            "denied",
+      ad_personalization:      "denied",
+      analytics_storage:       "denied",
+      functionality_storage:   "denied",
+      personalization_storage: "denied",
+      security_storage:        "granted",
+      wait_for_update:         500
+    });
+    g("set", "ads_data_redaction", true);
+    g("set", "url_passthrough", true);
+
+    var stored = readStore();
+    if (stored) pushConsent(stored.choices);
+  })();
+
+  /* ---- browser-level opt-out signals ----
+     Global Privacy Control is the successor to Do Not Track and is treated as a
+     legally valid opt-out in a growing number of jurisdictions. The cookie
+     policy states that these signals are respected, so they are: everything
+     optional stays denied and the banner is not shown. The visitor can still
+     override this deliberately via the cookie settings link. */
+  function optedOutByBrowser() {
+    try {
+      if (navigator.globalPrivacyControl === true) return true;
+      var dnt = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
+      return dnt === "1" || dnt === 1 || dnt === "yes";
+    } catch (e) { return false; }
+  }
+
+  /* ---- DOM ready: build the UI only if a choice has not been made ---- */
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", init);
   } else { init(); }
