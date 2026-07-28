@@ -34,26 +34,9 @@
 <link rel="preload" href="pk-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="pk-text.woff2" as="font" type="font/woff2" crossorigin>
 
-<!-- ══════════════ GOOGLE CONSENT MODE v2 DEFAULTS ══════════════
-     Must run first, and must not be deferred. Everything optional starts
-     denied, so no analytics or advertising storage exists until the visitor
-     chooses. Copy this block into the <head> of every page on the site.      -->
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){ dataLayer.push(arguments); }
-  gtag('consent','default',{
-    ad_storage:'denied',
-    ad_user_data:'denied',
-    ad_personalization:'denied',
-    analytics_storage:'denied',
-    functionality_storage:'denied',
-    personalization_storage:'denied',
-    security_storage:'granted',
-    wait_for_update:500
-  });
-  gtag('set','ads_data_redaction',true);
-  gtag('set','url_passthrough',true);
-</script>
+<!-- Cookie consent. Must be the first thing in head, above the Google tag.
+     Sets the Consent Mode v2 defaults itself. Same one line on every page. -->
+<script src="/consent.js"></script>
 
 <!-- Google tag (gtag.js). Loads after the consent defaults above, so it can
      never write analytics storage before a choice is made. dataLayer and the
@@ -615,7 +598,7 @@ h3{ font-size:clamp(1.3rem,1.15rem + .7vw,1.6rem); line-height:1.18; }
         <figure class="portrait reveal">
           <picture>
             <source type="image/webp" srcset="founder-900.webp 900w, founder-1400.webp 1400w" sizes="(max-width:860px) 100vw, 40vw">
-            <img src="founder-900.jpg" srcset="founder-900.jpg 900w, founder-1400.jpg 1400w"
+            <img src="founder-900.jpeg" srcset="founder-900.jpeg 900w, founder-1400.jpeg 1400w"
                  sizes="(max-width:860px) 100vw, 40vw" width="1400" height="933" loading="lazy" decoding="async"
                  alt="Sam Mustatea, founder of PainKiller Consulting.">
           </picture>
@@ -767,7 +750,5 @@ h3{ font-size:clamp(1.3rem,1.15rem + .7vw,1.6rem); line-height:1.18; }
 })();
 </script>
 
-<!-- Cookie consent. Same file goes on every page of the site. -->
-<script src="consent.js" defer></script>
 </body>
 </html>
