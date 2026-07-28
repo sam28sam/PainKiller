@@ -1,10 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Cookie consent. Must load before the Google tag. Sets the Consent Mode v2
+       defaults itself. Same one line on every page. -->
+  <script src="/consent.js"></script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>On-Site Warehouse Audit — PainKiller Consulting</title>
   <meta name="description" content="One day on-site. Seven days to your findings. Every bottleneck, quick win, and risk flag identified. Zero-risk guarantee on every audit." />
+  <!-- Added: this page had no canonical, unlike the rest of the site. -->
+  <link rel="canonical" href="https://painkillerconsulting.co.uk/audit.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
@@ -144,6 +150,10 @@
     .footer-bottom { border-top: 1px solid var(--rule); margin-top: 40px; padding-top: 24px; font-size: 0.75rem; color: var(--ink-light); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
     .footer-bottom a { color: var(--ink-light); }
     .footer-legal { display: flex; gap: 20px; }
+    /* Cookie settings control: a button, so it can reopen the consent panel,
+       styled to sit inline with the legal links. */
+    .footer-legal button { font: inherit; color: var(--ink-light); background: none; border: none; padding: 0; cursor: pointer; transition: color 0.2s; }
+    .footer-legal button:hover { color: var(--ink-mid); }
 
     @media (max-width: 900px) {
       .nav-links { display: none; } .nav-hamburger { display: flex; }
@@ -393,7 +403,7 @@
       <nav class="footer-links"><a href="services.html">Services</a><a href="audit.html">On-Site Audit</a><a href="scorecard.html">Scorecard</a><a href="results.html">Results</a><a href="tools.html">Tools</a><a href="about.html">About</a><a href="book.html">Book a Call</a></nav>
       <div class="footer-contact"><a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a><br>0333 339 0617<br><a href="https://www.linkedin.com/company/painkillerconsulting" target="_blank">LinkedIn</a></div>
     </div>
-    <div class="footer-bottom"><span>© 2025 PainKiller Consulting Ltd</span><div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a></div></div>
+    <div class="footer-bottom"><span>© 2025 PainKiller Consulting Ltd</span><div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a><button type="button" data-cookie-settings>Cookie settings</button></div></div>
   </div>
 </footer>
 <script>
