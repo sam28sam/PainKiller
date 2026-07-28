@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Cookie consent. Must load before the Google tag. Sets the Consent Mode v2
+       defaults itself. Same one line on every page. -->
+  <script src="/consent.js"></script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cookies Policy — PainKiller Consulting</title>
@@ -63,6 +67,10 @@
     .contact-card-label{font-size:0.72rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--red);margin-bottom:12px;}
     .contact-card-title{font-family:var(--font-serif);font-weight:700;font-size:1.2rem;color:var(--ink);margin-bottom:10px;line-height:1.3;}
     .contact-card p{font-size:0.95rem!important;margin-bottom:8px!important;}
+    /* Inline control so the consent panel can be reopened from the policy text,
+       which is where people look for it after reading this page. */
+    .inline-cookie-btn{font:inherit;font-size:1rem;color:var(--ink);background:none;border:none;border-bottom:1px solid var(--red);padding:0 0 1px;cursor:pointer;}
+    .inline-cookie-btn:hover{border-color:var(--ink);}
     .related-pages{padding:48px 0;background:var(--paper-mid);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);}
     .related-pages-label{font-size:0.72rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--red);margin-bottom:18px;}
     .related-pages-label::before{content:'';display:inline-block;width:20px;height:1.5px;background:var(--red);vertical-align:middle;margin-right:10px;}
@@ -83,6 +91,8 @@
     .footer-contact a{border-bottom:1px solid var(--rule);}
     .footer-bottom{border-top:1px solid var(--rule);margin-top:40px;padding-top:24px;font-size:0.75rem;color:var(--ink-light);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;}
     .footer-legal{display:flex;gap:20px;}
+    .footer-legal button{font:inherit;color:inherit;background:none;border:none;padding:0;cursor:pointer;transition:color 0.2s;}
+    .footer-legal button:hover{color:var(--ink-mid);}
     @media(max-width:900px){.nav-links{display:none;}.nav-hamburger{display:flex;}.related-pages-grid{grid-template-columns:1fr;}}
     @media(max-width:600px){.container,.legal-container{padding:0 20px;}.legal-header{padding:40px 0 32px;}.legal-body{padding:40px 0 56px;}.legal-intro{font-size:1.1rem;}.legal-body h2{font-size:1.3rem;}.cookie-table th,.cookie-table td{padding:12px;font-size:0.82rem;}}
   </style>
@@ -129,7 +139,7 @@
   <div class="legal-container">
     <span class="legal-eyebrow">Cookies Policy</span>
     <h1 class="legal-title">What cookies we use, what they do, and how to manage them.</h1>
-    <p class="legal-updated">Last updated: 28 May 2026 · UK PECR &amp; GDPR compliant</p>
+    <p class="legal-updated">Last updated: 28 July 2026 · UK PECR &amp; GDPR compliant</p>
   </div>
 </header>
 
@@ -139,23 +149,23 @@
     <p class="legal-intro">We keep cookies to a minimum on this website. This page tells you exactly what's running, why, and how to turn it off if you want to.</p>
 
     <h2>What is a cookie?</h2>
-    <p>A cookie is a small text file that a website places on your device (computer, phone, tablet) when you visit. Cookies help websites remember information about your visit — for example, that you've already clicked "OK" on a banner, or that you're logged in. Some cookies are essential for the site to work. Others are optional and used for analytics or advertising.</p>
+    <p>A cookie is a small text file that a website places on your device (computer, phone, tablet) when you visit. Cookies help websites remember information about your visit — for example, that you've already made a choice about cookies, or that you're logged in. Some cookies are essential for the site to work. Others are optional and used for analytics or advertising.</p>
 
     <h2>Our approach</h2>
-    <p>We use as few cookies as possible. The PainKiller website itself doesn't set any tracking, advertising, or non-essential cookies directly. The only cookies you'll encounter are set by the embedded third-party services we use to run booking forms and accept payment.</p>
+    <p>We use as few cookies as possible, and nothing optional runs until you say yes. When you first arrive, a banner asks what you're happy with. Until you make a choice, <strong>no analytics or advertising cookies are set at all</strong>. Accept and Reject are given equal prominence, nothing is pre-ticked, and you can change your mind at any time.</p>
 
     <div class="callout">
       <div class="callout-label">Plain English</div>
-      <p>We don't follow you around the internet. We don't sell your data to ad networks. We don't track your behaviour for retargeting. The cookies described below exist to make the forms and payments work, and (in future) to help us understand how the site is used in aggregate.</p>
+      <p>We don't follow you around the internet. We don't sell your data to ad networks. We don't track your behaviour for retargeting. We use Google Analytics to count visits in aggregate, and only if you agree to it. Say no and the site works exactly the same.</p>
     </div>
 
     <h2>Cookies currently in use</h2>
-    <p>The table below covers cookies you may encounter when using painkillerconsulting.co.uk:</p>
+    <p>The table below covers every cookie that painkillerconsulting.co.uk can set on your device:</p>
 
     <table class="cookie-table">
       <thead>
         <tr>
-          <th>Cookie source</th>
+          <th>Cookie</th>
           <th>Purpose</th>
           <th>Type</th>
           <th>Duration</th>
@@ -163,41 +173,47 @@
       </thead>
       <tbody>
         <tr>
-          <td>Tally (form embeds)</td>
-          <td>Enables the booking and contact forms to function. Tally uses minimal cookies to prevent spam and maintain form state.</td>
-          <td>Essential</td>
-          <td>Session / up to 1 year</td>
+          <td>pk_consent</td>
+          <td>Remembers your cookie choice, so you're not asked again on every page. Stores only the categories you agreed to, plus a timestamp and a version number.</td>
+          <td>Strictly necessary</td>
+          <td>6 months</td>
         </tr>
         <tr>
-          <td>Calendly (booking widget)</td>
-          <td>Enables the diagnostic call booking widget to function. Calendly uses cookies to maintain booking session state.</td>
-          <td>Essential</td>
-          <td>Session / up to 1 year</td>
+          <td>_ga</td>
+          <td>Google Analytics. Distinguishes one visitor from another so visits can be counted. <strong>Set only if you accept analytics cookies.</strong></td>
+          <td>Analytics (optional)</td>
+          <td>2 years</td>
         </tr>
         <tr>
-          <td>Stripe (payment processing)</td>
-          <td>Enables secure payment processing on Toolkit, Scorecard and Rapid-Resolve purchases. Stripe uses cookies for fraud prevention and transaction continuity.</td>
-          <td>Essential</td>
-          <td>Session / up to 2 years</td>
+          <td>_ga_6TX1GJKW2W</td>
+          <td>Google Analytics. Maintains session state for this specific property. <strong>Set only if you accept analytics cookies.</strong></td>
+          <td>Analytics (optional)</td>
+          <td>2 years</td>
         </tr>
       </tbody>
     </table>
 
-    <p>All three of the above are classed as <strong>strictly necessary</strong> under the UK Privacy and Electronic Communications Regulations (PECR), because they exist solely to enable the service you've actively asked for (booking a call, submitting a form, making a payment). Strictly necessary cookies do not require explicit consent under UK law.</p>
+    <p><strong>pk_consent</strong> is classed as strictly necessary under the UK Privacy and Electronic Communications Regulations (PECR), because it exists solely to record and honour the preference you've expressed. Strictly necessary cookies do not require consent.</p>
 
-    <h2>Cookies we may add in future</h2>
-    <p>We're considering adding analytics in the future to understand how the website is being used and where we can improve it. If we do, it will be one of:</p>
+    <p><strong>The two Google Analytics cookies are optional</strong> and are not set unless you accept them. If you decline, Google Analytics still runs in a cookieless mode that reports anonymous, aggregated totals with no identifier stored on your device and no cross-visit tracking.</p>
 
-    <h3>Google Analytics 4 (GA4)</h3>
-    <p>If we enable GA4, it will use cookies to collect aggregated usage data — pages viewed, traffic sources, approximate location (country/region level), and device type. Where GA4 is enabled, we will update this page and you will be given a clear opt-out mechanism before any non-essential analytics cookies are set.</p>
+    <h2>Third-party services we link to</h2>
+    <p>Some things you can do from this site happen on somebody else's platform rather than ours:</p>
 
-    <h3>Privacy-friendly analytics (Plausible, Fathom, or similar)</h3>
-    <p>We may instead choose a privacy-friendly analytics provider that doesn't use cookies at all. These platforms measure aggregate usage without tracking individuals. If we use one of these, no consent banner will be needed because no personal data is collected.</p>
+    <ul>
+      <li><strong>Calendly</strong> — booking a diagnostic call opens Calendly in a new tab. Any cookies are set by Calendly on their own domain, under their own policy, not by us.</li>
+      <li><strong>Stripe</strong> — purchases for the Toolkit, Scorecard and Rapid-Resolve are completed on Stripe's hosted checkout. Stripe sets cookies for fraud prevention and transaction continuity on their domain.</li>
+      <li><strong>Google Fonts</strong> — typefaces on this site are served by Google Fonts, which does not set cookies but does receive your IP address as part of the request.</li>
+    </ul>
 
-    <p>Until we make this decision and update the policy accordingly, no analytics cookies are running on this site.</p>
+    <p>Because these are separate destinations rather than embedded widgets, we can't set or read their cookies, and they can't set cookies through our pages.</p>
 
-    <h2>How to manage cookies</h2>
-    <p>You can control cookies through your browser settings:</p>
+    <h2>Changing your mind</h2>
+    <p>You can review or change your choice at any time: <button type="button" class="inline-cookie-btn" data-cookie-settings>open cookie settings</button>. The same link sits in the footer of every page. Withdrawing consent is exactly as easy as giving it, which is a requirement rather than a courtesy.</p>
+    <p>If you clear your browser cookies, your saved preference goes with them and you'll be asked again on your next visit. We also re-ask everyone roughly every six months, so consent stays current rather than being assumed indefinitely.</p>
+
+    <h2>How to manage cookies in your browser</h2>
+    <p>You can also control cookies through your browser settings:</p>
 
     <ul>
       <li><strong>Safari (iOS):</strong> Settings → Safari → Block All Cookies (note: this may break some features of websites you use)</li>
@@ -207,13 +223,13 @@
       <li><strong>Edge:</strong> Settings → Cookies and site permissions → Manage and delete cookies</li>
     </ul>
 
-    <p>You can also clear existing cookies through the same settings panels. Note that blocking essential cookies will prevent some features of this website (and most websites) from working — for example, the booking forms and payment processing.</p>
+    <p>You can also clear existing cookies through the same settings panels. Note that blocking all cookies will prevent this site from remembering your consent choice, so the banner will reappear on every visit.</p>
 
-    <h2>Do Not Track</h2>
-    <p>Some browsers send a "Do Not Track" signal to websites. We respect this signal — if we ever add non-essential analytics cookies, we will not set them on browsers sending a Do Not Track header.</p>
+    <h2>Do Not Track and Global Privacy Control</h2>
+    <p>Some browsers and extensions send an automatic opt-out signal, either the older "Do Not Track" header or the newer Global Privacy Control. <strong>We respect both.</strong> If your browser sends either signal, analytics and advertising cookies stay switched off and you won't be shown the consent banner at all. You can still turn analytics on deliberately through the cookie settings link if you want to.</p>
 
     <h2>Updates to this policy</h2>
-    <p>If we change how we use cookies — for example, by adding analytics — we'll update this page and the "last updated" date at the top. Material changes (such as adding non-essential tracking) will be accompanied by a clear notification on the site.</p>
+    <p>If we change how we use cookies, we'll update this page and the "last updated" date at the top. Material changes, such as adding a new category of tracking, will also reset the consent banner so you're asked again rather than carried over on an old answer.</p>
 
     <div class="contact-card">
       <div class="contact-card-label">Questions</div>
@@ -270,6 +286,8 @@
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms</a>
         <a href="cookies.html">Cookies</a>
+        <!-- Reopens the consent panel. Withdrawal must be as easy as consent. -->
+        <button type="button" data-cookie-settings>Cookie settings</button>
       </div>
     </div>
   </div>
