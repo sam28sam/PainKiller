@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Cookie consent. Must load before the Google tag. Sets the Consent Mode v2
+       defaults itself. Same one line on every page. -->
+  <script src="/consent.js"></script>
+
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Warehouse Operations Scorecard — Diagnostic Tool for UK Warehouse Operations | PainKiller Consulting</title>
@@ -224,6 +228,10 @@
     .footer-bottom{border-top:1px solid var(--rule);margin-top:40px;padding-top:24px;font-size:0.75rem;color:var(--ink-light);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;}
     .footer-bottom a{color:var(--ink-light);}
     .footer-legal{display:flex;gap:20px;}
+    /* Cookie settings control: a button, so it can reopen the consent panel,
+       styled to sit inline with the legal links. */
+    .footer-legal button{font:inherit;color:var(--ink-light);background:none;border:none;padding:0;cursor:pointer;transition:color 0.2s;}
+    .footer-legal button:hover{color:var(--ink-mid);}
 
     /* ANIMATIONS */
     @media (prefers-reduced-motion: no-preference) {
@@ -285,6 +293,7 @@
   <a href="index.html">Home</a>
   <a href="services.html">Services</a>
   <a href="audit.html">Audit</a>
+  <a href="scorecard.html">Scorecard</a>
   <a href="results.html">Results</a>
   <a href="tools.html">Tools</a>
   <a href="about.html">About</a>
@@ -297,8 +306,9 @@
     <ul class="nav-links">
       <li><a href="services.html">Services</a></li>
       <li><a href="audit.html">Audit</a></li>
+      <li><a href="scorecard.html" class="active">Scorecard</a></li>
       <li><a href="results.html">Results</a></li>
-      <li><a href="tools.html" class="active">Tools</a></li>
+      <li><a href="tools.html">Tools</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="book.html" class="nav-cta">Book Free Call</a></li>
     </ul>
@@ -702,6 +712,8 @@
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
         <a href="cookies.html">Cookies</a>
+        <!-- Reopens the consent panel. Withdrawal must be as easy as consent. -->
+        <button type="button" data-cookie-settings>Cookie settings</button>
       </div>
     </div>
   </div>
