@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Cookie consent. Must load before the Google tag. Sets the Consent Mode v2
+       defaults itself. Same one line on every page. -->
+  <script src="/consent.js"></script>
+
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About — Sam, Founder | PainKiller Consulting</title>
   <meta name="description" content="PainKiller Consulting was founded by Sam — 15 years inside UK warehouse operations across Aldi, Lidl, British Airways, and WHSmith." />
@@ -146,6 +150,10 @@
     .footer-contact a{border-bottom:1px solid var(--rule);}
     .footer-bottom{border-top:1px solid var(--rule);margin-top:40px;padding-top:24px;font-size:0.75rem;color:var(--ink-light);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;}
     .footer-legal{display:flex;gap:20px;}
+    /* Cookie settings control: a button, so it can reopen the consent panel,
+       styled to sit inline with the legal links. */
+    .footer-legal button{font:inherit;color:inherit;background:none;border:none;padding:0;cursor:pointer;transition:color 0.2s;}
+    .footer-legal button:hover{color:var(--ink-mid);}
 
     @media(max-width:900px){
       .nav-links{display:none;}.nav-hamburger{display:flex;}
@@ -448,6 +456,8 @@
         <a href="privacy.html">Privacy Policy</a>
         <a href="terms.html">Terms</a>
         <a href="cookies.html">Cookies</a>
+        <!-- Reopens the consent panel. Withdrawal must be as easy as consent. -->
+        <button type="button" data-cookie-settings>Cookie settings</button>
       </div>
     </div>
   </div>
