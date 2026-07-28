@@ -1,6 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Cookie consent. Must load before the Google tag. Sets the Consent Mode v2
+       defaults itself. Same one line on every page. -->
+  <script src="/consent.js"></script>
+
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Services &amp; Pricing — PainKiller Consulting</title>
   <meta name="description" content="Straightforward warehouse operations consultancy services. From a £49 toolkit to full 90-day transformation programmes. Transparent pricing, UK travel inclusive on audits." />
@@ -84,6 +88,10 @@
     .footer-bottom{border-top:1px solid var(--rule);margin-top:40px;padding-top:24px;font-size:0.75rem;color:var(--ink-light);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;}
     .footer-bottom a{color:var(--ink-light);}
     .footer-legal{display:flex;gap:20px;}
+    /* Cookie settings control: a button, so it can reopen the consent panel,
+       styled to sit inline with the legal links. */
+    .footer-legal button{font:inherit;color:var(--ink-light);background:none;border:none;padding:0;cursor:pointer;transition:color 0.2s;}
+    .footer-legal button:hover{color:var(--ink-mid);}
 
     @media(max-width:900px){
       .nav-links{display:none;}.nav-hamburger{display:flex;}
@@ -353,7 +361,7 @@
     </nav>
     <div class="footer-contact"><a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a><br>0333 339 0617<br><a href="https://www.linkedin.com/company/painkillerconsulting" target="_blank">LinkedIn</a></div>
   </div>
-  <div class="footer-bottom"><span>© 2025 PainKiller Consulting Ltd</span><div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a></div></div>
+  <div class="footer-bottom"><span>© 2025 PainKiller Consulting Ltd</span><div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a><button type="button" data-cookie-settings>Cookie settings</button></div></div>
 </div></footer>
 <script>
   document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('open'));
