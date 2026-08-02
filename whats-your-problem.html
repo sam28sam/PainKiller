@@ -294,7 +294,11 @@ h3{ font-size:clamp(1.3rem,1.15rem + .7vw,1.6rem); line-height:1.18; }
 .talk-band{ border-top:1px solid var(--line); }
 .talk-grid{ display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1fr); gap:clamp(2rem,5vw,4rem); align-items:center; }
 .portrait{ margin:0; }
-.portrait img{ width:100%; aspect-ratio:1/1; object-fit:cover; object-position:48% 22%;
+/* height:auto is load-bearing. The img carries width/height attributes for
+   layout stability, and without height:auto those resolve to a fixed 933px,
+   which makes the browser ignore aspect-ratio and render the photo as a very
+   tall strip. */
+.portrait img{ width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; object-position:48% 22%;
   border-radius:var(--radius); background:var(--line); }
 .portrait figcaption{ margin-top:1rem; text-align:center; }
 .cap-name{ display:block; font-family:var(--font-display); font-weight:700; font-size:1.05rem; color:var(--ink); }
@@ -339,12 +343,16 @@ h3{ font-size:clamp(1.3rem,1.15rem + .7vw,1.6rem); line-height:1.18; }
 @media (max-width:760px){ .groups{ grid-template-columns:1fr; gap:1.75rem; } }
 @media (max-width:820px){
   .cards{ grid-template-columns:1fr; }
-  /* Comparison unstacks to a single column. Explicit placement is dropped so
-     auto-flow follows document order: PainKiller heading, its six rows, then
-     DockSync heading and its six. */
-  .cmp{ grid-template-columns:1fr; }
+  /* Comparison drops the grid completely rather than trying to override it.
+     The explicit row placement above uses :nth-child, which outranks any plain
+     ".ev-l li" override on specificity, so both columns kept landing in the
+     same cells and printed on top of each other. Switching the container to
+     block makes every grid-row and grid-column property inert, and normal
+     document order takes over: PainKiller heading, its six rows, then DockSync
+     heading and its six. */
+  .cmp{ display:block; }
+  .ev{ display:block; }
   .cmp-rule{ display:none; }
-  .cmp-head-l,.cmp-head-r,.ev-l li,.ev-r li{ grid-column:1; grid-row:auto; }
   .cmp-head-r{ margin-top:2.5rem; }
 }
 @media (max-width:560px){
