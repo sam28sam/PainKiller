@@ -217,6 +217,20 @@
     }
     .sidebar-link:hover { color: var(--red); border-color: var(--red); }
 
+    /* Homepage decision questions and call invitation */
+    .hero-primary-action { max-width: 100%; }
+    .hero-primary-action .btn-primary { background: var(--red); color: #fff; }
+    .hero-primary-action .btn-primary:hover { background: #A93226; }
+    .hero-call-note { max-width: 36ch; margin-top: 12px; font-size: 0.85rem; line-height: 1.6; color: var(--ink-mid); }
+    .hero .hero-actions { align-items: flex-start; }
+    .hero .hero-actions > .btn-text { margin-top: 14px; }
+    .hero-decision { border: 1px solid var(--rule); border-top: 3px solid var(--red); background: #fff; padding: 28px; box-shadow: 0 16px 38px #1a1a180a; }
+    .hero-decision-label { margin-bottom: 16px; color: var(--red); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; }
+    .hero-decision-item { padding: 20px 0; border-top: 1px solid var(--rule); }
+    .hero-decision-item:last-child { padding-bottom: 0; }
+    .hero-decision-item h2 { margin-bottom: 7px; font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; line-height: 1.35; color: var(--ink); }
+    .hero-decision-item p { font-size: 1rem; line-height: 1.65; color: var(--ink-mid); }
+
     /* ─── EXPERIENCE STRIP ───────────────────────────────── */
     .experience-strip {
       background: var(--paper);
@@ -571,27 +585,28 @@
         <h1 class="hero-headline">Make the right decision<br><em>for your warehouse.</em></h1>
         <p class="hero-sub">Decide what to change, where to invest and how to make it work. Practical advice and hands-on support for warehouse capacity, productivity and day-to-day operations.</p>
         <div class="hero-actions">
-          <a href="book.html" class="btn-primary">Book Free Diagnostic Call</a>
+          <div class="hero-primary-action">
+            <a href="book.html" class="btn-primary" aria-describedby="hero-call-note">Discuss your project</a>
+            <p class="hero-call-note" id="hero-call-note">Free 20-minute diagnostic call with Sam · No obligation</p>
+          </div>
           <a href="scorecard.html" class="btn-text">Or score your operation yourself — £99 →</a>
         </div>
         <p class="hero-guarantee"><strong>Zero-risk guarantee on all audits.</strong> If we don't identify savings greater than our fee, you don't pay the second instalment.</p>
       </div>
-      <aside class="hero-sidebar">
-        <div class="sidebar-label">Client results</div>
-        <div class="sidebar-stat">
-          <div class="sidebar-number">17%</div>
-          <div class="sidebar-desc">Reduction in overtime at a multi-shift operation of 80+ staff</div>
+      <aside class="hero-decision" aria-label="Questions to resolve before committing">
+        <p class="hero-decision-label">Before the next commitment</p>
+        <div class="hero-decision-item">
+          <h2>More space?</h2>
+          <p>Check whether a better layout or flow could release capacity before taking another unit.</p>
         </div>
-        <div class="sidebar-stat">
-          <div class="sidebar-number">22%</div>
-          <div class="sidebar-desc">Increase in pick rate at a retail fulfilment site — same headcount</div>
+        <div class="hero-decision-item">
+          <h2>More people?</h2>
+          <p>Understand what is driving overtime and backlogs before adding to the team.</p>
         </div>
-        <div class="sidebar-stat">
-          <div class="sidebar-number">28%</div>
-          <div class="sidebar-desc">Faster goods-in to shelf at a high-throughput FMCG operation</div>
+        <div class="hero-decision-item">
+          <h2>New systems?</h2>
+          <p>Define the problem and what the operation needs before investing in technology.</p>
         </div>
-        <p class="sidebar-source">Anonymised. Sector and site size available on request.</p>
-        <a href="blog/" class="sidebar-link">Or read the field notes →</a>
       </aside>
     </div>
   </div>
