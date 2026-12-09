@@ -552,6 +552,61 @@
       .services-table td:last-child { padding-bottom: 20px; }
       .experience-mark { font-size: 0.9rem; }
     }
+
+    /* Homepage: three ways to work together */
+    .services-offers { padding: 70px 0; background: var(--paper-mid); line-height: 1.7; }
+    .services-offers .pk-section-intro { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 38px; }
+    .services-offers h2 { font-family: var(--font-serif); font-weight: 600; font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1.25; letter-spacing: -0.025em; max-width: 27ch; }
+    .services-offers .pk-section-intro > p { max-width: 40ch; color: var(--ink-mid); font-size: 0.9rem; }
+    .services-offers .pk-eyebrow { display: block; margin-bottom: 22px; font-size: 0.69rem; letter-spacing: 0.13em; text-transform: uppercase; font-weight: 600; color: #686861; }
+    .services-offers .pk-eyebrow.red { color: var(--red); }
+    .services-offers .pk-offers { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; }
+    .services-offers .pk-card { display: flex; flex-direction: column; min-width: 0; padding: 26px 22px 24px; border: 1px solid var(--rule); border-top: 3px solid var(--ink); background: var(--paper); }
+    .services-offers .pk-card--featured { border-color: #e6b8b0; border-top-color: var(--red); background: #f7e7e3; }
+    .services-offers .pk-card-label { display: flex; align-items: flex-start; min-height: 47px; }
+    .services-offers .pk-card-label .pk-eyebrow { margin: 5px 0 0; }
+    .services-offers .pk-badge { display: inline-block; width: fit-content; padding: 6px 10px; background: var(--red); color: #fff; font-family: var(--font-sans); font-size: 0.64rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1.5; }
+    .services-offers .pk-card h3 { font-family: var(--font-serif); font-weight: 600; font-size: 1.55rem; line-height: 1.3; margin-bottom: 18px; }
+    .services-offers .pk-card p { font-size: 0.88rem; color: var(--ink-mid); }
+    .services-offers .pk-card-summary { margin-bottom: 12px; }
+    .services-offers .pk-card ul { padding-left: 19px; color: var(--ink-mid); font-size: 0.85rem; line-height: 1.7; }
+    .services-offers .pk-card li { margin: 7px 0; }
+    .services-offers .pk-card .pk-card-support { margin-top: 18px; padding: 13px 0 0; border-top: 1px solid var(--rule); color: var(--ink); font-size: 0.8rem; line-height: 1.55; }
+    .services-offers .pk-card-support strong { display: block; margin-bottom: 3px; color: var(--red); font-size: 0.67rem; letter-spacing: 0.09em; text-transform: uppercase; }
+    .services-offers .pk-card .pk-price { font-family: var(--font-serif); font-size: 1.7rem; color: var(--ink); margin-top: auto; padding-top: 20px; }
+    .services-offers .pk-small { font-size: 0.8rem; color: #686861; line-height: 1.75; }
+    .services-offers .pk-card .pk-small { font-size: 0.76rem; margin-top: 7px; color: #686861; }
+    .services-offers .pk-text-link { align-self: flex-start; margin-top: 0; padding-top: 24px; font-size: 0.87rem; font-weight: 600; text-decoration: underline; text-underline-offset: 0.22em; }
+    .services-offers .pk-card--featured .pk-text-link { color: #a82f24; }
+    .services-offers .pk-support-note { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 20px; align-items: start; margin-top: 26px; padding: 20px 22px; border: 1px solid var(--rule); background: var(--paper); }
+    .services-offers .pk-support-note strong { font-family: var(--font-serif); font-size: 1.05rem; }
+    .services-offers .pk-support-note p { font-size: 0.84rem; color: var(--ink-mid); max-width: 78ch; }
+    @media (min-width: 861px) {
+      @supports (grid-template-rows: subgrid) {
+        .services-offers .pk-offers { row-gap: 0; }
+        .services-offers .pk-card { display: grid; grid-template-rows: subgrid; grid-row: span 10; row-gap: 0; }
+        .services-offers .pk-card-summary { margin: 0 0 12px; }
+        .services-offers .pk-card ul { display: grid; grid-template-rows: subgrid; grid-row: span 3; row-gap: 0; margin: 0; padding-left: 19px; }
+        .services-offers .pk-card li { margin: 0; padding: 7px 0; }
+        .services-offers .pk-card .pk-card-support { margin: 18px 0 0; padding-top: 13px; }
+        .services-offers .pk-card .pk-price { margin: 0; padding-top: 20px; }
+        .services-offers .pk-text-link { align-self: start; }
+      }
+    }
+    @media (max-width: 860px) {
+      .services-offers .pk-offers { grid-template-columns: 1fr; gap: 25px; }
+      .services-offers .pk-section-intro { display: block; }
+      .services-offers .pk-section-intro > p { margin-top: 20px; max-width: 62ch; }
+    }
+    @media (max-width: 600px) {
+      .services-offers { padding: 45px 0; }
+      .services-offers h2 { font-size: 1.9rem; }
+      .services-offers .pk-eyebrow { font-size: 0.64rem; margin-bottom: 19px; }
+      .services-offers .pk-section-intro { margin-bottom: 28px; }
+      .services-offers .pk-offers { gap: 32px; }
+      .services-offers .pk-text-link { padding-top: 20px; }
+      .services-offers .pk-support-note { grid-template-columns: 1fr; gap: 8px; }
+    }
   </style>
 
   <!-- Google tag (gtag.js) — Google Analytics 4 -->
@@ -700,80 +755,7 @@
   </div>
 </section>
 
-<section class="services">
-  <div class="container">
-    <div class="services-header">
-      <p class="label">Services &amp; Pricing</p>
-      <h2 class="section-headline">Straightforward services. Transparent pricing.</h2>
-    </div>
-    <table class="services-table">
-      <thead>
-        <tr>
-          <th style="width:34%">Service</th>
-          <th style="width:18%">Price</th>
-          <th style="width:33%">What it covers</th>
-          <th style="width:15%"></th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>
-            <div class="svc-name">Operations Toolkit</div>
-            <div class="svc-desc">Five operational templates: labour tracker, slotting matrix, goods-in checklist, shift handover log, KPI dashboard. Instant download.</div>
-          </td>
-          <td><div class="svc-price">£49<span class="svc-unit">one-time · instant</span></div></td>
-          <td style="font-size:0.85rem;color:var(--ink-mid);line-height:1.6;">Templates only. For ops managers who prefer to run improvements independently.</td>
-          <td><a href="https://buy.stripe.com/eVq3cxd5V261eRYgF35kk00" class="svc-cta" target="_blank" rel="noopener noreferrer">Buy now →</a></td>
-        </tr>
-        <tr>
-          <td>
-            <div class="svc-name">Warehouse Operations Scorecard <span class="badge">New</span></div>
-            <div class="svc-desc">25-question diagnostic across six operational health dimensions. 10 minutes. Instant 10-page scored PDF report. The same methodology used in our on-site audits.</div>
-          </td>
-          <td><div class="svc-price">£99<span class="svc-unit">one-time · instant</span></div></td>
-          <td style="font-size:0.85rem;color:var(--ink-mid);line-height:1.6;">For ops managers wanting an independent, structured view before committing to an audit.</td>
-          <td><a href="scorecard.html" class="svc-cta">Learn more →</a></td>
-        </tr>
-        <tr>
-          <td>
-            <div class="svc-name">Rapid-Resolve</div>
-            <div class="svc-desc">One specific problem. One 90-minute working session. Written action plan within 48 hours. No diagnostic call required before purchase.</div>
-          </td>
-          <td><div class="svc-price">£297<span class="svc-unit">fixed · no call needed</span></div></td>
-          <td style="font-size:0.85rem;color:var(--ink-mid);line-height:1.6;">For a single, well-defined operational problem where a full audit isn't needed.</td>
-          <td><a href="https://buy.stripe.com/bJe5kFgi7cKFfW22Od5kk01" class="svc-cta" target="_blank" rel="noopener noreferrer">Buy now →</a></td>
-        </tr>
-        <tr class="featured">
-          <td>
-            <div class="svc-name">On-Site Audit <span class="badge">Flagship</span></div>
-            <div class="svc-desc">Full floor-level operational assessment. Every bottleneck, quick win, and risk flag identified. Written findings in 7 working days. UK travel inclusive. Zero-risk guarantee.</div>
-          </td>
-          <td><div class="svc-price">from £950<span class="svc-unit">£475 deposit · £475 on delivery</span></div></td>
-          <td style="font-size:0.85rem;color:var(--ink-mid);line-height:1.6;">For sites of 50-300 staff with labour, throughput, or process problems that haven't responded to internal fixes.</td>
-          <td><a href="audit.html" class="svc-cta">Learn more →</a></td>
-        </tr>
-        <tr>
-          <td>
-            <div class="svc-name">Transformation Programme</div>
-            <div class="svc-desc">A 90-day hands-on programme — Sam embedded in your operation 2 to 3 days per week — taking audit findings and turning them into implemented, measurable change. Weekly leadership reviews, supervisor coaching, monthly progress reports.</div>
-          </td>
-          <td><div class="svc-price">£4,500<span class="svc-unit">per month · 90-day engagement</span></div></td>
-          <td style="font-size:0.85rem;color:var(--ink-mid);line-height:1.6;">For operations that need hands-on execution, not just a report. UK travel inclusive.</td>
-          <td><a href="transformation.html" class="svc-cta">Learn more →</a></td>
-        </tr>
-        <tr>
-          <td>
-            <div class="svc-name">Operational Health Retainer</div>
-            <div class="svc-desc">Light-touch ongoing engagement. Monthly review call, async KPI review, ad-hoc advisory, and a quarterly half-day site visit. For operations that want to maintain the gains.</div>
-          </td>
-          <td><div class="svc-price">£650<span class="svc-unit">per month · cancel any time</span></div></td>
-          <td style="font-size:0.85rem;color:var(--ink-mid);line-height:1.6;">For operations that want a consistent external perspective without the cost of active project work. 30 days notice to cancel.</td>
-          <td><a href="retainer.html" class="svc-cta">Learn more →</a></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
+<section class="services services-offers" id="services" aria-labelledby="services-title"><div class="container"><div class="pk-section-intro"><div><span class="pk-eyebrow">Three ways to work together</span><h2 id="services-title">From the first decision to a working operation.</h2></div><p>Start at the stage your business needs. Each service has a defined scope and direct support from Sam throughout the agreed work.</p></div><div class="pk-three pk-offers"><article class="pk-card pk-card--featured"><div class="pk-card-label"><span class="pk-badge">Flagship review</span></div><h3>Warehouse Decision Review</h3><p class="pk-card-summary">Before committing to more space or operating cost, establish what is limiting the warehouse and compare the realistic options.</p><ul><li>One on-site day and review of agreed data</li><li>Current approach compared with up to two options</li><li>Written decision pack and prioritised actions</li></ul><p class="pk-card-support"><strong>Support</strong>One on-site day plus a 45-minute decision discussion after the pack.</p><p class="pk-price">from £950</p><p class="pk-small">One site</p><a class="pk-text-link" href="/audit.html">Explore the Decision Review →</a></article><article class="pk-card"><div class="pk-card-label"><span class="pk-eyebrow red">Plan the operation</span></div><h3>Warehouse Capacity &amp; Layout Planning</h3><p class="pk-card-summary">For a business planning growth, a new warehouse or changes to its existing layout.</p><ul><li>Capacity model and concept layout options</li><li>Operating flow and indicative investment comparison</li><li>Staged implementation roadmap</li></ul><p class="pk-card-support"><strong>Support</strong>Project check-ins and a review workshop over the agreed 2–4 week plan.</p><p class="pk-price">From £3,500</p><p class="pk-small">Usually 2–4 weeks from agreed inputs</p><a class="pk-text-link" href="/capacity-layout.html">Explore Capacity &amp; Layout Planning →</a></article><article class="pk-card"><div class="pk-card-label"><span class="pk-eyebrow red">Put changes into practice</span></div><h3>Warehouse Improvement &amp; Implementation</h3><p class="pk-card-summary">For a team with an agreed priority that needs practical support alongside daily operations.</p><ul><li>A pilot in one operating area</li><li>Working procedures and supervisor briefing</li><li>Review of observed results against a baseline</li></ul><p class="pk-card-support"><strong>Support</strong>Up to two on-site days and four scheduled remote progress reviews.</p><p class="pk-price">From £3,000</p><p class="pk-small">Defined assignment over 4–6 weeks</p><a class="pk-text-link" href="/transformation.html">Explore Implementation Support →</a></article></div><div class="pk-support-note"><strong>Direct, defined support</strong><p>Sam leads each engagement personally. Your written proposal confirms the meetings, site time, review points and deliverables included, so you know how much support you will receive before the work begins.</p></div><div style="margin-top:22px"><p class="pk-small">Fees cover the agreed scope. Any travel costs and applicable VAT are confirmed in writing before you book.</p></div></div></section>
 
 <section class="guarantee">
   <div class="container">
