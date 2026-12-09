@@ -294,21 +294,39 @@
       line-height: 1.2; letter-spacing: -0.02em; color: var(--ink);
     }
 
-    /* ─── PROBLEM ────────────────────────────────────────── */
+    /* ─── START WITH THE DECISION ────────────────────────── */
     .problem { padding: 88px 0; border-bottom: 1px solid var(--rule); }
-    .problem-inner {
-      display: grid; grid-template-columns: 1fr 1fr;
-      gap: 80px; align-items: start;
+    .decision-section-header {
+      display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+      gap: 48px; align-items: end; margin-bottom: 48px;
     }
-    .problem-copy .section-headline { margin-bottom: 24px; }
-    .problem-copy p { font-size: 1rem; color: var(--ink-mid); line-height: 1.75; margin-bottom: 16px; }
-    .problem-list { list-style: none; border-top: 1px solid var(--rule); }
-    .problem-list li {
-      display: flex; gap: 16px; padding: 18px 0;
-      border-bottom: 1px solid var(--rule); font-size: 0.95rem;
-      color: var(--ink-mid); line-height: 1.5;
+    .decision-section-intro, .decision-scenario-copy {
+      font-size: 1rem; line-height: 1.75; color: var(--ink-mid);
     }
-    .problem-list li::before { content: '—'; color: var(--red); flex-shrink: 0; font-weight: 600; margin-top: 1px; }
+    .decision-scenarios {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      column-gap: 40px; row-gap: 24px;
+    }
+    .decision-scenario {
+      display: grid; grid-row: span 3; grid-template-rows: subgrid;
+      align-content: start; min-width: 0;
+    }
+    .decision-scenario-number {
+      font-size: 0.85rem; font-weight: 500; letter-spacing: 0.04em; color: var(--red);
+    }
+    .decision-scenario h3 {
+      font-family: var(--font-serif); font-weight: 600;
+      font-size: clamp(1.25rem, 2vw, 1.5rem); line-height: 1.3; color: var(--ink);
+    }
+    @supports not (grid-template-rows: subgrid) {
+      .decision-scenario { grid-row: auto; grid-template-rows: auto minmax(3.9em, auto) 1fr; gap: 24px; }
+    }
+    @media (max-width: 760px) {
+      .decision-section-header { grid-template-columns: 1fr; gap: 20px; margin-bottom: 36px; }
+      .decision-scenarios { grid-template-columns: 1fr; row-gap: 36px; }
+      .decision-scenario { grid-row: auto; grid-template-rows: auto auto auto; gap: 14px; }
+      .decision-scenario h3 { font-size: 1.4rem; }
+    }
 
     /* ─── HOW IT WORKS ───────────────────────────────────── */
     .how { padding: 88px 0; background: var(--paper-mid); border-bottom: 1px solid var(--rule); }
@@ -621,25 +639,31 @@
   </div>
 </div>
 
-<section class="problem">
+<section class="problem decision-section" aria-labelledby="decision-title">
   <div class="container">
-    <div class="problem-inner">
-      <div class="problem-copy">
-        <p class="label">The Problem</p>
-        <h2 class="section-headline">High labour costs are rarely the real problem.</h2>
-        <p>When overtime keeps climbing and output doesn't follow, it feels like a headcount issue. It almost never is.</p>
-        <p>What looks like a people problem is usually process waste — poor flow, wasted movement, invisible bottlenecks repeating themselves across every shift. The kind of thing that only becomes visible when someone stands on the floor and looks for it properly.</p>
-        <p>Most operations managers feel the symptoms. Very few have the time — or the outside perspective — to find the actual cause.</p>
+    <div class="decision-section-header">
+      <div>
+        <p class="label">Start with the decision</p>
+        <h2 class="section-headline" id="decision-title">What is changing in your warehouse?</h2>
       </div>
-      <ul class="problem-list">
-        <li>Overtime that never fully clears, no matter how many people you add</li>
-        <li>Pick rates that plateau regardless of training or incentives</li>
-        <li>Goods-in backlogs that ripple into every other part of the operation</li>
-        <li>Error rates you've quietly accepted as normal</li>
-        <li>Bottlenecks that appear to move but never disappear</li>
-        <li>KPIs that look acceptable on paper but feel wrong on the floor</li>
-        <li>A site that runs fine — until it doesn't, and no one's sure why</li>
-      </ul>
+      <p class="decision-section-intro">Useful advice starts with a specific question, a decision-maker and a date by which the answer is needed.</p>
+    </div>
+    <div class="decision-scenarios">
+      <article class="decision-scenario">
+        <p class="decision-scenario-number">01</p>
+        <h3>Your existing site feels full.</h3>
+        <p class="decision-scenario-copy">Before taking another unit, establish whether the constraint is storage, stock positioning, staging space or the way work moves through the building.</p>
+      </article>
+      <article class="decision-scenario">
+        <p class="decision-scenario-number">02</p>
+        <h3>You are planning a layout or move.</h3>
+        <p class="decision-scenario-copy">Turn growth expectations and operating requirements into a plan before the layout, equipment or property commitment becomes difficult to change.</p>
+      </article>
+      <article class="decision-scenario">
+        <p class="decision-scenario-number">03</p>
+        <h3>Costs are growing faster than the work.</h3>
+        <p class="decision-scenario-copy">Understand why overtime, handling or backlogs are increasing, then agree a focused improvement your team can put into practice.</p>
+      </article>
     </div>
   </div>
 </section>
