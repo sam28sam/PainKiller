@@ -277,8 +277,9 @@
     /* ─── STRIP ──────────────────────────────────────────── */
     .strip { background: var(--paper); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 22px 0; }
     .strip-inner {
-      display: flex; align-items: center; justify-content: center; gap: 14px;
-      font-size: 0.82rem; color: var(--ink-mid); flex-wrap: wrap;
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center;
+      gap: clamp(8px, 2vw, 24px); text-align: center;
+      font-size: clamp(0.75rem, 2.5vw, 0.82rem); color: var(--ink-mid);
     }
     .strip-inner strong { color: var(--ink); font-weight: 600; letter-spacing: 0.01em; }
     .strip-sep { color: var(--red); font-weight: 700; }
@@ -613,13 +614,9 @@
 <div class="strip">
   <div class="container">
     <div class="strip-inner">
+      <strong>Founder-led</strong>
+      <strong>Defined scope</strong>
       <strong>UK-based</strong>
-      <span class="strip-sep">·</span>
-      <span>Warehousing &amp; logistics operations</span>
-      <span class="strip-sep">·</span>
-      <span>Findings in 7 working days</span>
-      <span class="strip-sep">·</span>
-      <strong>Zero-risk guarantee on every audit</strong>
     </div>
   </div>
 </div>
