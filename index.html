@@ -452,6 +452,12 @@
     .field-notes-promo .btn-text {
       color: var(--paper); border-bottom-color: var(--paper);
     }
+    .about-panels { display: grid; gap: 24px; min-width: 0; align-self: stretch; grid-template-rows: repeat(2, minmax(0, 1fr)); }
+    .about-panels > div { margin: 0; padding: 28px; border-left: 3px solid var(--red); }
+    .about-panels .section-headline { margin-top: 0; margin-bottom: 18px; }
+    .about-panels .about-blockquote p { margin-top: 0; margin-bottom: 0; }
+    .about-panels .field-notes-promo::before { display: none; }
+    @media (max-width: 900px) { .about-panels { grid-template-rows: auto; } }
     .field-notes-promo .btn-text:hover { color: var(--red); border-bottom-color: var(--red); }
 
     /* ─── RESULTS ────────────────────────────────────────── */
@@ -726,12 +732,8 @@
         </ul>
         <a href="about.html" class="btn-text">Full background →</a>
       </div>
-      <div>
-        <div class="about-blockquote"><h3 class="section-headline" style="font-size:1.75rem">Practical support, agreed in advance.</h3><p style="margin-top:18px">Sam leads the work personally. Your proposal sets out the meetings, site visits and review points included, so you know what to expect throughout the engagement.</p></div>
-        <div class="about-context">
-          <div class="about-context-label">A note on independence</div>
-          <p>Recommendations start with what the operation needs. Sam also founded DockSync, a separate dock scheduling product, and will make that interest clear whenever it is relevant. If the right answer is something you can implement with no external help, that's what the report will say.</p>
-        </div>
+      <div class="about-panels">
+        <div class="about-blockquote"><h3 class="section-headline" style="font-size:1.75rem">Practical support, agreed in advance.</h3><p>Sam leads the work personally. Your proposal sets out the meetings, site visits and review points included, so you know what to expect throughout the engagement.</p></div>
         <div class="field-notes-promo">
           <span class="label">Resources</span>
           <h3>Practical guides for warehouse decisions.</h3>
