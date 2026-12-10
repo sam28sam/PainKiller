@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/consent.js"></script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Warehouse Improvement &amp; Implementation — PainKiller Consulting</title>
@@ -14,7 +15,7 @@
     :root{
       --ink:#1A1A18;--ink-mid:#4A4A46;--ink-light:#8A8A84;
       --paper:#FAFAF7;--paper-mid:#F2F2ED;--paper-dark:#E8E8E2;
-      --rule:#DDDDD6;--red:#C0392B;--red-light:#F5EAE9;
+      --rule:#DDDDD6;--red:#C0392B;--red-light:#f2f2ed;
       --font-serif:'Playfair Display',Georgia,serif;
       --font-sans:'DM Sans',system-ui,sans-serif;
     }
@@ -176,15 +177,10 @@
   </style>
 
   <!-- Google tag (gtag.js) — Google Analytics 4 -->
-  <script src="/consent.js"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX1GJKW2W"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-6TX1GJKW2W');
-  </script>
+  
+  
 <style id="service-detail-styles">
-.pk-service-page{--pk-ink:#1a1a18;--pk-mid:#4a4a46;--pk-muted:#686861;--pk-paper:#fafaf7;--pk-tint:#f2f2ed;--pk-rule:#ddddd6;--pk-red:#c0392b;--pk-red-hover:#9d2d22;--pk-red-text:#a82f24;--pk-warm:#f7e7e3;--pk-warm-rule:#e6b8b0;--pk-serif:'Playfair Display',Georgia,serif;--pk-sans:'DM Sans',system-ui,sans-serif}
+.pk-service-page{--pk-ink:#1a1a18;--pk-mid:#4a4a46;--pk-muted:#686861;--pk-paper:#fafaf7;--pk-tint:#f2f2ed;--pk-rule:#ddddd6;--pk-red:#c0392b;--pk-red-hover:#c0392b;--pk-red-text:#c0392b;--pk-warm:#f2f2ed;--pk-warm-rule:#ddddd6;--pk-serif:'Playfair Display',Georgia,serif;--pk-sans:'DM Sans',system-ui,sans-serif}
 .pk-service-page{margin:0;background:var(--pk-paper);color:var(--pk-ink);font-family:var(--pk-sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
 .pk-service-page *,.pk-service-page *::before,.pk-service-page *::after{box-sizing:border-box}
 .pk-service-page h1,.pk-service-page h2,.pk-service-page h3,.pk-service-page p{margin:0}
@@ -469,39 +465,17 @@
 .pk-service-page .pk-section-intro{flex-direction:column;align-items:flex-start;gap:16px}
 .pk-service-page .pk-section-intro>p{max-width:68ch;margin-top:0}
 </style>
+<link rel="stylesheet" href="/assets/navigation-review.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX1GJKW2W"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6TX1GJKW2W');</script>
 </head>
-<body>
+<body class="pk-shell">
 
-<div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-close" id="mobileClose">✕</button>
-  <a href="index.html">Home</a>
-  <a href="services.html">Services</a>
-  <a href="audit.html">Audit</a>
-  <a href="scorecard.html">Scorecard</a>
-  <a href="results.html">Results</a>
-  <a href="tools.html">Tools</a>
-  <a href="about.html">About</a>
-  <a href="book.html">Book a Call</a>
-</div>
 
-<nav>
-  <div class="nav-inner">
-    <a href="index.html" class="nav-logo">Pain<span>Killer</span> Consulting</a>
-    <ul class="nav-links">
-      <li><a href="services.html" class="active">Services</a></li>
-      <li><a href="audit.html">Audit</a></li>
-      <li><a href="scorecard.html">Scorecard</a></li>
-      <li><a href="results.html">Results</a></li>
-      <li><a href="tools.html">Tools</a></li>
-      <li><a href="about.html">About</a></li>
-      <li><a href="book.html" class="nav-cta">Book Free Call</a></li>
-    </ul>
-    <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
-  </div>
-</nav>
+
+<a href="#pk-main-content" class="pk-site-skip">Skip to content</a><header class="pk-site-header"><div class="pk-site-header-inner"><a href="/index.html" class="pk-site-logo" aria-label="PainKiller Consulting home">Pain<span>Killer</span> Consulting</a><button class="pk-site-menu-button" id="pk-menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="pk-site-navigation"><span class="pk-menu-label">Menu</span><span class="pk-site-menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button><nav class="pk-site-nav" id="pk-site-navigation" aria-label="Main navigation"><a href="/services.html" aria-current="page">Services</a><a href="/results.html">Results</a><a href="/about.html">About</a><a href="/tools.html">Resources</a><a href="/book.html" class="pk-site-cta">Discuss your project</a></nav></div></header><div id="pk-main-content" tabindex="-1"></div>
 
 <!-- ─── HERO ─────────────────────────────────────── -->
-<main id="main" class="pk-service-page"><section class="pk-hero"><div class="pk-wrap"><div class="pk-intro"><span class="pk-eyebrow">Warehouse Improvement &amp; Implementation</span><h1>Turn an agreed improvement into a working routine.</h1><p class="pk-lead">When the priority is clear, the next challenge is making the change while orders still need to leave. Sam works with your warehouse manager to plan the pilot, support the team and check whether the change delivers the intended result.</p><p style="margin-top:22px;font-weight:600">Assignments from £3,000 · Four to six weeks</p><div class="pk-actions"><a class="pk-button" href="https://calendly.com/sam-painkillerconsulting/30min" target="_blank" rel="noopener noreferrer">Discuss this project<span aria-hidden="true">→</span></a></div></div></div></section><section class="pk-section"><div class="pk-wrap pk-detail-layout"><div class="pk-prose"><h2>What this can cover</h2>
+<main id="main" class="pk-service-page"><section class="pk-hero"><div class="pk-wrap"><div class="pk-intro"><span class="pk-eyebrow">Warehouse Improvement &amp; Implementation</span><h1>Turn an agreed improvement into a working routine.</h1><p class="pk-lead">When the priority is clear, the next challenge is making the change while orders still need to leave. Sam works with your warehouse manager to plan the pilot, support the team and check whether the change delivers the intended result.</p><p style="margin-top:22px;font-weight:600">From £3,000 · Four to six weeks</p><div class="pk-actions"><a class="pk-button" href="/book.html" target="_blank" rel="noopener noreferrer">Discuss your project<span aria-hidden="true">→</span></a></div><p class="pk-small" style="margin-top:12px">Free 20-minute diagnostic call</p></div></div></section><section class="pk-section"><div class="pk-wrap pk-detail-layout"><div class="pk-prose"><h2>What this can cover</h2>
 <p>A focused change in one operating area, such as goods-in, replenishment, picking or packing. The assignment starts with an agreed objective and baseline and finishes with a practical handover to the person who will own the process.</p>
 <h2>Standard starting scope</h2>
 <ul><li>One improvement priority in one operating area.</li><li>An agreed baseline and up to three measures of performance.</li><li>A pilot plan with responsibilities, dependencies and a review date.</li><li>Up to two on-site days and four scheduled remote progress reviews.</li><li>Up to two working procedures and practical supervisor briefing.</li><li>A final review of the observed results, open issues and next actions.</li></ul>
@@ -512,44 +486,11 @@
 <p>Assignments start at £3,000. The written proposal confirms the number of consultant days, site visits, deliverables and review points. Calendar duration does not imply continuous attendance.</p>
 <p>Travel costs, applicable VAT and any specialist support are confirmed before you commit. Additional work requires an agreed change to the scope and fee.</p>
 <h2>How results are assessed</h2>
-<p>We compare performance with the agreed baseline and explain changes in volume, order mix, staffing or other factors that affect the comparison. Releasing hours or increasing throughput is reported separately from a reduction in actual expenditure.</p><h2>Before work starts</h2><p>Before you book, you will receive a written scope confirming the deliverables, timetable, responsibilities, fee, payment schedule, travel arrangements and any specialist input. Additional work is agreed separately. Financial estimates depend on the evidence available and are distinguished from results achieved after implementation.</p></div><aside class="pk-sidebar"><h2>Your engagement at a glance</h2><dl><dt>Fee</dt><dd>Defined assignments from £3,000</dd><dt>Elapsed time</dt><dd>Four to six weeks</dd><dt>Starting scope</dt><dd>One priority in one operating area</dd><dt>Attendance</dt><dd>Up to two on-site days and four remote progress reviews</dd><dt>Internal owner</dt><dd>Your warehouse or operations manager</dd></dl><a class="pk-button" href="https://calendly.com/sam-painkillerconsulting/30min" target="_blank" rel="noopener noreferrer">Discuss your project<span aria-hidden="true">→</span></a><div style="margin-top:18px"><p class="pk-small">Fees cover the agreed scope. Any travel costs and applicable VAT are confirmed in writing before you book.</p></div></aside></div></section><section class="pk-cta"><div class="pk-wrap"><h2>What do you need to decide about your warehouse?</h2><p>We will discuss the decision, the deadline and the support you need. If there is a suitable piece of work, you will receive a written scope and fee before committing.</p><div class="pk-actions"><a class="pk-button" href="https://calendly.com/sam-painkillerconsulting/30min" target="_blank" rel="noopener noreferrer">Discuss your project<span aria-hidden="true">→</span></a></div><p class="pk-small">Prefer email? <a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a></p></div></section></main>
+<p>We compare performance with the agreed baseline and explain changes in volume, order mix, staffing or other factors that affect the comparison. Releasing hours or increasing throughput is reported separately from a reduction in actual expenditure.</p><h2>Before work starts</h2><p>Before you book, you will receive a written scope confirming the deliverables, timetable, responsibilities, fee, payment schedule, travel arrangements and any specialist input. Additional work is agreed separately. Financial estimates depend on the evidence available and are distinguished from results achieved after implementation.</p></div><aside class="pk-sidebar"><h2>Your engagement at a glance</h2><dl><dt>Fee</dt><dd>From £3,000</dd><dt>Elapsed time</dt><dd>Four to six weeks</dd><dt>Starting scope</dt><dd>One priority in one operating area</dd><dt>Attendance</dt><dd>Up to two on-site days and four remote progress reviews</dd><dt>Internal owner</dt><dd>Your warehouse or operations manager</dd></dl><a class="pk-button" href="/book.html" target="_blank" rel="noopener noreferrer">Discuss your project<span aria-hidden="true">→</span></a><div style="margin-top:18px"><p class="pk-small">Fees cover the agreed scope. Any travel costs and applicable VAT are confirmed in writing before you book.</p></div></aside></div></section><section class="pk-cta"><div class="pk-wrap"><h2>What do you need to decide about your warehouse?</h2><p>We will discuss the decision, the deadline and the support you need. If there is a suitable piece of work, you will receive a written scope and fee before committing.</p><div class="pk-actions"><a class="pk-button" href="/book.html" target="_blank" rel="noopener noreferrer">Discuss your project<span aria-hidden="true">→</span></a></div><p class="pk-small">Prefer email? <a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a></p></div></section></main>
 
-<footer>
-  <div class="container">
-    <div class="footer-inner">
-      <div>
-        <div class="footer-logo">Pain<span>Killer</span> Consulting</div>
-        <p class="footer-tagline">Warehouse operations consultancy. UK-based.</p>
-      </div>
-      <nav class="footer-links">
-        <a href="services.html">Services</a>
-        <a href="audit.html">On-Site Audit</a>
-        <a href="scorecard.html">Scorecard</a>
-        <a href="results.html">Results</a>
-        <a href="about.html">About</a>
-        <a href="book.html">Book a Call</a>
-      </nav>
-      <div class="footer-contact">
-        <a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a><br>
-        <a href="tel:03333390617">0333 339 0617</a><br>
-        <a href="https://www.linkedin.com/company/painkillerconsulting" target="_blank">LinkedIn</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2025 PainKiller Consulting Ltd</span>
-      <div class="footer-legal">
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="cookies.html">Cookies</a>
-      </div>
-    </div>
-  </div>
-</footer>
+<footer class="pk-site-footer"><div class="pk-site-footer-inner"><div class="pk-site-footer-grid"><div><a href="/index.html" class="pk-site-logo">Pain<span>Killer</span> Consulting</a><p>Practical advice for warehouse capacity, layout and operational improvement.</p><div class="pk-site-contact"><a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a><a href="tel:+443333390617">0333 339 0617</a><a href="https://www.linkedin.com/company/painkillerconsulting" rel="noopener" target="_blank">LinkedIn</a></div></div><div><h2>Work with Sam</h2><nav class="pk-site-footer-links" aria-label="Company"><a href="/services.html">Services</a><a href="/results.html">Results</a><a href="/about.html">About</a><a href="/book.html">Discuss your project</a></nav></div><div><h2>Resources and support</h2><nav class="pk-site-footer-links" aria-label="Resources"><a href="/tools.html">All resources</a><a href="/blog/">Warehouse guides</a><a href="/tools.html#toolkit-signup">Free Operations Toolkit</a><a href="/retainer.html">Existing-client support</a><a href="/docksync.html">DockSync</a></nav></div></div><div class="pk-site-footer-bottom"><span>© 2026 PainKiller Consulting.</span><div class="pk-site-footer-legal"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/cookies.html">Cookies</a><button type="button" data-cookie-settings>Cookie settings</button></div></div></div></footer>
 
-<script>
-  document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('open'));
-  document.getElementById('mobileClose').addEventListener('click',()=>document.getElementById('mobileMenu').classList.remove('open'));
-</script>
-<script async src="https://tally.so/widgets/embed.js"></script>
-</body>
+
+
+<script src="/assets/navigation-review.js"></script></body>
 </html>

@@ -1,0 +1,56 @@
+/* Scoped proposal: service grouping and specialist offer. */
+.pk-shell .pk-offers--grouped{column-gap:22px;row-gap:0}
+.pk-review-route,.pk-project-routes{display:contents}
+.pk-shell .pk-group-heading{font:600 .875rem/1.5 var(--font-sans);padding:18px 22px;margin:0;border:1px solid var(--rule);border-bottom:0;min-height:64px;display:flex;align-items:center;color:var(--ink)}
+.pk-group-heading--review{grid-column:1;grid-row:1;background:#fafaf7}
+.pk-shell .pk-group-heading--projects{grid-column:2 / 4;grid-row:1;justify-content:space-between;gap:20px;background:#f2f2ed;border-top:3px solid #1a1a18}
+.pk-group-heading--projects strong{font-weight:600}
+.pk-group-heading--projects span{font-weight:400;color:#686861;font-size:.8125rem}
+.pk-shell .pk-offers--grouped .pk-card--featured{grid-column:1;grid-row:2 / span 10}
+.pk-shell .pk-offers--grouped .pk-card--layout{grid-column:2;grid-row:2 / span 10}
+.pk-shell .pk-offers--grouped .pk-card--implementation{grid-column:3;grid-row:2 / span 10}
+.pk-shell .pk-offers--grouped .pk-card--layout,.pk-shell .pk-offers--grouped .pk-card--implementation{border-top:1px solid var(--rule);background:#fff}
+.pk-shell .pk-combined-note{grid-column:2 / 4;grid-row:12;font-size:.875rem;line-height:1.65;color:#4a4a46;margin:0;padding:16px 22px;background:#f2f2ed;border:1px solid var(--rule);border-top:0}
+.pk-service-page .pk-project-pair{border:1px solid var(--pk-rule);border-top:3px solid var(--pk-ink);background:#f2f2ed;margin-top:34px;padding:28px}
+.pk-service-page .pk-project-pair-heading{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:end;margin:0 0 26px}
+.pk-service-page .pk-project-pair-heading .pk-eyebrow{margin-bottom:10px;font-size:.875rem}
+.pk-service-page .pk-project-pair-title{font:600 1.55rem/1.3 var(--pk-serif);color:var(--pk-ink);max-width:24ch}
+.pk-service-page .pk-project-pair-heading>p{font-size:1rem;line-height:1.7;color:var(--pk-mid)}
+.pk-service-page .pk-project-pair .pk-service-row{background:#fff;grid-template-columns:240px minmax(0,1fr);gap:32px;padding:28px;margin-bottom:18px;border:1px solid var(--pk-rule)}
+.pk-service-page .pk-project-pair-note{font-size:.875rem;color:var(--pk-mid);line-height:1.7;margin-top:22px}
+.pk-service-page .pk-partner-section{background:var(--pk-paper)}
+.pk-service-page .pk-partner-intro{max-width:750px;margin-bottom:30px}
+.pk-service-page .pk-partner-intro .pk-eyebrow{color:var(--pk-red);margin-bottom:14px}
+.pk-service-page .pk-partner-intro>p{font-size:1.05rem;color:var(--pk-mid);line-height:1.7;margin-top:18px}
+.pk-service-page .pk-partner-offer{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,1fr);border:1px solid var(--pk-rule);border-top:3px solid var(--pk-red);background:#fff}
+.pk-service-page .pk-partner-offer-main{padding:34px}
+.pk-service-page .pk-partner-offer h3{font:600 1.7rem/1.3 var(--pk-serif);letter-spacing:-.02em;margin:0 0 18px;max-width:25ch}
+.pk-service-page .pk-partner-offer p{font-size:1rem;line-height:1.7;color:var(--pk-mid)}
+.pk-service-page .pk-partner-offer ul{padding-left:20px;margin:20px 0 24px;font-size:1rem;line-height:1.7;color:var(--pk-mid)}
+.pk-service-page .pk-partner-offer li{margin:8px 0}
+.pk-service-page .pk-partner-offer .pk-text-link{font-size:1rem}
+.pk-service-page .pk-partner-offer-aside{padding:34px;background:#f2f2ed;border-left:1px solid var(--pk-rule)}
+.pk-service-page .pk-partner-offer-aside .pk-partner-fee-label{font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#686861}
+.pk-service-page .pk-partner-offer-aside .pk-partner-fee{font:600 1.7rem/1.3 var(--pk-serif);color:var(--pk-ink);margin:15px 0}
+.pk-service-page .pk-partner-offer-aside .pk-button{font-size:1rem;margin-top:25px}
+.pk-service-page .pk-partner-offer-aside .pk-small{font-size:.875rem;margin-top:12px}
+@media(max-width:860px){
+.pk-shell .pk-offers--grouped{display:block}
+.pk-review-route,.pk-project-routes{display:block}
+.pk-shell .pk-group-heading{min-height:0;padding:16px 22px}
+.pk-shell .pk-group-heading--projects{margin-top:32px}
+.pk-shell .pk-offers--grouped .pk-card{display:flex}
+.pk-shell .pk-offers--grouped .pk-card--layout{margin-bottom:18px}
+.pk-shell .pk-offers--grouped .pk-card ul{display:block}
+.pk-service-page .pk-project-pair{padding:22px}
+.pk-service-page .pk-project-pair-heading{grid-template-columns:1fr;gap:16px}
+.pk-service-page .pk-project-pair .pk-service-row{grid-template-columns:1fr;gap:20px;padding:24px}
+.pk-service-page .pk-partner-offer{grid-template-columns:1fr}
+.pk-service-page .pk-partner-offer-aside{border-left:0;border-top:1px solid var(--pk-rule)}
+}
+@media(max-width:520px){
+.pk-shell .pk-group-heading--projects{align-items:flex-start;flex-direction:column;gap:3px}
+.pk-service-page .pk-project-pair{padding:16px}
+.pk-service-page .pk-project-pair .pk-service-row{padding:22px 18px}
+.pk-service-page .pk-partner-offer-main,.pk-service-page .pk-partner-offer-aside{padding:26px 22px}
+}

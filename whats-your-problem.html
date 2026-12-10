@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
+<script src="/consent.js"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>What's Your Problem? | Find the Right Warehouse Solution</title>
-<meta name="description" content="Whether you need expert warehouse consulting or dock scheduling software, start by identifying the right solution for your operation.">
+<title>Find Your Starting Point | PainKiller Consulting</title>
+<meta name="description" content="Find the right starting point: a Warehouse Decision Review, Capacity & Layout Planning, or Warehouse Improvement & Implementation.">
 <meta name="theme-color" content="#FAFAF8">
 <link rel="canonical" href="https://painkillerconsulting.co.uk/whats-your-problem.html">
 
@@ -19,16 +20,16 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PainKiller Consulting">
 <meta property="og:locale" content="en_GB">
-<meta property="og:title" content="What's Your Problem? | Find the Right Warehouse Solution">
-<meta property="og:description" content="Whether you need expert warehouse consulting or dock scheduling software, start by identifying the right solution for your operation.">
+<meta property="og:title" content="Find Your Starting Point | PainKiller Consulting">
+<meta property="og:description" content="Find the right starting point: a Warehouse Decision Review, Capacity & Layout Planning, or Warehouse Improvement & Implementation.">
 <meta property="og:url" content="https://painkillerconsulting.co.uk/whats-your-problem.html">
 <meta property="og:image" content="https://painkillerconsulting.co.uk/whats-your-problem-og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="PainKiller Consulting. What are you trying to solve?">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="What's Your Problem? | Find the Right Warehouse Solution">
-<meta name="twitter:description" content="Whether you need expert warehouse consulting or dock scheduling software, start by identifying the right solution for your operation.">
+<meta name="twitter:title" content="Find Your Starting Point | PainKiller Consulting">
+<meta name="twitter:description" content="Find the right starting point: a Warehouse Decision Review, Capacity & Layout Planning, or Warehouse Improvement & Implementation.">
 <meta name="twitter:image" content="https://painkillerconsulting.co.uk/whats-your-problem-og.png">
 
 <link rel="preload" href="pk-display.woff2" as="font" type="font/woff2" crossorigin>
@@ -36,55 +37,61 @@
 
 <!-- Cookie consent. Must be the first thing in head, above the Google tag.
      Sets the Consent Mode v2 defaults itself. Same one line on every page. -->
-<script src="/consent.js"></script>
+
 
 <!-- Google tag (gtag.js). Loads after the consent defaults above, so it can
      never write analytics storage before a choice is made. dataLayer and the
      gtag function are already defined above; deliberately not redefined here.
      Moving to Tag Manager later means swapping this block for the GTM
      container snippet and leaving everything else alone. -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX1GJKW2W"></script>
-<script>
-  gtag('js', new Date());
-  gtag('config', 'G-6TX1GJKW2W');
-</script>
+
+
 
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "What's Your Problem? | Find the Right Warehouse Solution",
-  "description": "Whether you need expert warehouse consulting or dock scheduling software, start by identifying the right solution for your operation.",
+  "name": "Find Your Starting Point | PainKiller Consulting",
+  "description": "Find the right starting point: a Warehouse Decision Review, Capacity & Layout Planning, or Warehouse Improvement & Implementation.",
   "inLanguage": "en-GB",
   "url": "https://painkillerconsulting.co.uk/whats-your-problem.html",
-  "isPartOf": { "@type": "WebSite", "name": "PainKiller Consulting", "url": "https://painkillerconsulting.co.uk/" },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "PainKiller Consulting",
+    "url": "https://painkillerconsulting.co.uk/"
+  },
   "about": [
-    { "@type": "Service", "name": "Warehouse operations consultancy", "provider": { "@type": "Organization", "name": "PainKiller Consulting" } },
-    { "@type": "SoftwareApplication", "name": "DockSync", "applicationCategory": "BusinessApplication", "url": "https://docksync.app" }
+    {
+      "@type": "Service",
+      "name": "Warehouse Decision Review",
+      "provider": {
+        "@type": "Organization",
+        "name": "PainKiller Consulting"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Warehouse Capacity & Layout Planning",
+      "provider": {
+        "@type": "Organization",
+        "name": "PainKiller Consulting"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Warehouse Improvement & Implementation",
+      "provider": {
+        "@type": "Organization",
+        "name": "PainKiller Consulting"
+      }
+    }
   ]
 }
 </script>
 
 <style>
-/* ==========================================================================
-   PAINKILLER CONSULTING: "What's Your Problem?" subpage.
-
-   PALETTE  Sampled pixel by pixel from the live site, not guessed:
-              paper  #FAFAF8   band  #F1F2ED
-              ink    #1A1A18   red   #B04334
-            Red belongs to PainKiller (the host brand). DockSync is given ink
-            so the host colour is never used to badge a third-party product.
-
-   TYPE     Playfair Display (display) and Inter (text), variable, subset to
-            Latin, self-hosted. These are read from the screenshot rather than
-            from the site CSS, which the fetch tool cannot return. If the real
-            stack differs, change the two font-family variables below.
-
-   JOURNEY  Land, read one question, one tap, gone. Two taps from arrival to
-            either destination. Everything under the selector is for people who
-            scroll instead of tapping.
-   ========================================================================== */
+/* PainKiller Consulting: three current services. */
 
 @font-face{
   font-family:"PK Display";
@@ -103,7 +110,7 @@
   --paper:#FAFAF8; --band:#F1F2ED; --card:#FFFFFF;
   --ink:#1A1A18; --ink-soft:#54514A; --muted:#6A665D;
   --line:#E5E4DC; --line-strong:#D5D3C8;
-  --red:#B04334; --red-deep:#93372A; --red-soft:#F7EEEC;
+  --red:#c0392b; --red-deep:#c0392b; --red-soft:#F1F2ED;
 
   --font-display:"PK Display",Georgia,"Times New Roman",serif;
   --font-text:"PK Text",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
@@ -169,147 +176,30 @@ h3{ font-size:clamp(1.3rem,1.15rem + .7vw,1.6rem); line-height:1.18; }
 .nav-mobile a{ display:block; padding:.95rem 0; text-decoration:none; color:var(--ink); font-weight:500; }
 @media (max-width:940px){ .nav-desktop{ display:none; } .nav-toggle{ display:inline-flex; } }
 
-/* ============================ 1 · SELECTOR ============================ */
-.select-band{ padding-block:clamp(2.25rem,4.5vw,3.25rem) clamp(2.25rem,4vw,3rem); }
-/* Width is set on the heading, not the wrapper: a ch value on the wrapper
-   resolves against body font-size and crushes a 3.6rem heading to five lines. */
-.select-head{ text-align:center; max-width:46rem; margin:0 auto clamp(1.5rem,3vw,2rem); }
-.select-head h1{ max-width:12ch; margin-inline:auto; text-wrap:balance; }
-.select-head .eyebrow{ justify-content:center; }
-
-/* Two columns, one symptom family each. Wider buttons mean every label sits
-   on a single line, and a vertical scan is faster than a horizontal one.
-   Constrained width so the pair reads as a deliberate block rather than
-   sprawling to the full page. */
-.groups{ display:grid; grid-template-columns:1fr 1fr; gap:clamp(1.5rem,3.5vw,2.75rem);
-  max-width:60rem; margin-inline:auto; }
-.group-label{ font-size:.7rem; font-weight:600; letter-spacing:.15em; text-transform:uppercase;
-  color:var(--muted); margin:0 0 .8rem; padding-bottom:.6rem; border-bottom:1px solid var(--line); }
-.opts{ display:flex; flex-direction:column; gap:.6rem; }
-
-.opt{ display:flex; align-items:center; width:100%; min-height:100%; text-align:left;
-  font:inherit; font-size:.97rem; font-weight:450; color:var(--ink); background:var(--card);
-  border:1px solid var(--line-strong); border-radius:var(--radius);
-  padding:.95rem 1.05rem; cursor:pointer; line-height:1.35;
-  transition:border-color .16s var(--ease), background .16s var(--ease), color .16s var(--ease), box-shadow .16s var(--ease); }
-.opt:hover{ border-color:var(--red); background:var(--red-soft); }
-.opt[aria-pressed="true"]{ border-color:var(--red); background:var(--red); color:#fff; font-weight:500;
-  box-shadow:0 10px 22px -14px rgba(176,67,52,.75); }
-
-.answer{ max-width:60rem; margin:clamp(1.5rem,3vw,2rem) auto 0; }
-.answer-inner{ background:var(--card); border:1px solid var(--line); border-left:3px solid var(--red);
-  border-radius:var(--radius); padding:clamp(1.15rem,2.5vw,1.55rem); }
-.answer p{ margin:0 0 1.15rem; color:var(--ink-soft); font-size:1.03rem; line-height:1.55; }
-.answer .zone{ font-weight:600; color:var(--red); }
-.answer-empty{ text-align:center; color:var(--muted); font-size:.9rem; margin:0; }
-.escape{ text-align:center; margin:clamp(1.25rem,2.5vw,1.6rem) 0 0; font-size:.95rem; color:var(--muted); }
-.escape a{ color:var(--ink); font-weight:500; text-decoration:none; border-bottom:1px solid var(--red);
-  padding-bottom:1px; }
-.escape a:hover{ color:var(--red); }
-
-/* ============================ EXPERIENCE STRIP ============================ */
-.proof{ background:var(--band); border-block:1px solid var(--line);
-  padding-block:clamp(2rem,4vw,2.75rem); text-align:center; }
-.proof-label{ font-size:.7rem; font-weight:600; letter-spacing:.17em; text-transform:uppercase;
-  color:var(--muted); margin:0 0 1.1rem; }
-.proof-names{ display:flex; flex-wrap:wrap; justify-content:center; align-items:center;
-  gap:.6rem 0; margin:0; font-family:var(--font-display); font-weight:700;
-  font-size:clamp(1rem,.94rem + .35vw,1.22rem); color:var(--ink); line-height:1.25; }
-.proof-names span{ padding:0 1.15rem; }
-.proof-names span + span{ border-left:1px solid var(--line-strong); }
-@media (max-width:640px){
-  .proof-names span{ padding:0 .55rem; font-size:.98rem; }
-  .proof-names span + span{ border-left:0; }
-  .proof-names span:not(:last-child)::after{ content:"\00b7"; margin-left:.55rem; color:var(--line-strong); }
-}
-
-/* ============================ BUTTONS ============================ */
-.btn{ display:inline-flex; align-items:center; gap:.6rem; font:inherit; font-weight:600; font-size:.98rem;
-  text-decoration:none; cursor:pointer; border-radius:var(--radius); padding:.88rem 1.45rem;
-  border:1px solid var(--ink); background:var(--ink); color:#fff;
-  transition:background .2s var(--ease), transform .12s var(--ease), box-shadow .2s var(--ease); }
-.btn:hover{ background:#000; box-shadow:0 12px 26px -14px rgba(26,26,24,.75); }
-.btn:active{ transform:translateY(1px); }
-.btn .ico{ transition:transform .2s var(--ease); }
-.btn:hover .ico{ transform:translateX(4px); }
-
-/* ============================ 2 · TWO PATHS ============================ */
-.cards{ display:grid; grid-template-columns:repeat(2,1fr); gap:clamp(1.25rem,3vw,2rem); }
-.card{ position:relative; background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
-  padding:clamp(1.75rem,3vw,2.5rem); display:flex; flex-direction:column;
-  transition:transform .25s var(--ease), box-shadow .25s var(--ease), border-color .25s var(--ease); }
-.card::before{ content:""; position:absolute; top:0; left:0; height:3px; width:56px; background:var(--red); }
-.card.software::before{ background:var(--ink); }
-.card:hover{ transform:translateY(-5px); box-shadow:0 24px 48px -30px rgba(26,26,24,.42); border-color:var(--line-strong); }
-.card.recommended{ border-color:var(--red); box-shadow:0 0 0 3px var(--red-soft), 0 24px 48px -30px rgba(176,67,52,.45); }
-.card-icon{ color:var(--red); margin-bottom:1.5rem; }
-.card.software .card-icon{ color:var(--ink); }
-.card h3{ margin-bottom:.9rem; }
-.card p{ color:var(--ink-soft); margin:0 0 1.9rem; }
-.card-cta{ margin-top:auto; }
-
-/* ============================ 3 · COMPARISON ============================
-   One shared grid so each PainKiller row sits level with its DockSync
-   counterpart. Row heights come from the taller cell of the pair, which is why
-   the two lists cannot be separate containers. */
-.compare-band{ border-top:1px solid var(--line); background:#fff; }
-.compare-head{ text-align:center; max-width:46rem; margin:0 auto clamp(2.5rem,5vw,3.5rem); }
-.compare-head h2{ max-width:14ch; margin-inline:auto; text-wrap:balance; }
-.compare-head .eyebrow{ justify-content:center; }
-
-.cmp{ display:grid; grid-template-columns:1fr 1px 1fr; column-gap:clamp(1.5rem,4vw,3.5rem); }
-.cmp-head-l{ grid-column:1; grid-row:1; }
-.cmp-head-r{ grid-column:3; grid-row:1; }
-.cmp-rule{ grid-column:2; grid-row:1 / -1; background:var(--line); position:relative; }
-.cmp-rule::after{ content:""; position:absolute; top:50%; left:50%; width:9px; height:9px; border-radius:50%;
-  background:var(--red); transform:translate(-50%,-50%); box-shadow:0 0 0 5px #fff; }
-.cmp-head h3{ margin-bottom:.3rem; }
-.cmp-head .sub{ color:var(--muted); font-size:.76rem; font-weight:600; letter-spacing:.15em;
-  text-transform:uppercase; margin:0 0 1.4rem; }
-
-.ev{ display:contents; list-style:none; margin:0; padding:0; }
-.ev li{ display:flex; gap:.85rem; align-items:flex-start; padding:1rem 0; border-top:1px solid var(--line); }
-.ev-l li{ grid-column:1; }
-.ev-r li{ grid-column:3; }
-.ev-l li:nth-child(1),.ev-r li:nth-child(1){ grid-row:2; }
-.ev-l li:nth-child(2),.ev-r li:nth-child(2){ grid-row:3; }
-.ev-l li:nth-child(3),.ev-r li:nth-child(3){ grid-row:4; }
-.ev-l li:nth-child(4),.ev-r li:nth-child(4){ grid-row:5; }
-.ev-l li:nth-child(5),.ev-r li:nth-child(5){ grid-row:6; }
-.ev-l li:nth-child(6),.ev-r li:nth-child(6){ grid-row:7; }
-.tick{ flex:none; width:17px; height:17px; margin-top:.3rem; }
-.ev-l .tick{ color:var(--red); }
-.ev-r .tick{ color:var(--ink); }
-.ev-t{ display:block; font-weight:600; color:var(--ink); }
-.ev-d{ display:block; color:var(--ink-soft); font-size:.94rem; line-height:1.5; margin-top:.15rem; }
-.ev-n{ font-weight:600; color:var(--ink); }
-
-.compare-foot{ margin:clamp(2.25rem,4vw,3rem) auto 0; padding-top:clamp(1.75rem,3.5vw,2.25rem);
-  border-top:1px solid var(--line); text-align:center; max-width:64ch; }
-.compare-foot p{ color:var(--ink-soft); font-size:1.05rem; margin:0; }
-.compare-foot strong{ color:var(--ink); font-weight:600; }
-.compare-foot .src{ display:block; margin-top:1rem; font-size:.82rem; color:var(--muted); }
-
-/* ============================ 4 · REASSURANCE ============================ */
-.talk-band{ border-top:1px solid var(--line); }
-.talk-grid{ display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1fr); gap:clamp(2rem,5vw,4rem); align-items:center; }
-.portrait{ margin:0; }
-/* height:auto is load-bearing. The img carries width/height attributes for
-   layout stability, and without height:auto those resolve to a fixed 933px,
-   which makes the browser ignore aspect-ratio and render the photo as a very
-   tall strip. */
-.portrait img{ width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; object-position:48% 22%;
-  border-radius:var(--radius); background:var(--line); }
-.portrait figcaption{ margin-top:1rem; text-align:center; }
-.cap-name{ display:block; font-family:var(--font-display); font-weight:700; font-size:1.05rem; color:var(--ink); }
-.cap-role{ display:block; margin-top:.3rem; font-size:.7rem; font-weight:600; letter-spacing:.15em;
-  text-transform:uppercase; color:var(--muted); }
-.bio{ margin:1.4rem 0 0; font-size:.95rem; line-height:1.65; color:var(--ink-soft); }
-.bio .ev-n{ color:var(--ink); }
-.talk-copy h2{ margin-bottom:1.15rem; }
-.talk-copy p.talk-body{ color:var(--ink-soft); font-size:1.12rem; margin:0 0 2rem; }
-.talk-fine{ margin:1.75rem 0 0; font-size:.88rem; color:var(--muted); max-width:46ch; line-height:1.6; }
-@media (max-width:860px){ .talk-grid{ grid-template-columns:1fr; gap:2.25rem; } .portrait img{ aspect-ratio:4/3; } }
+/* Current service routes */
+.service-route-page{padding-block:clamp(3rem,6vw,5rem);}
+.route-intro{max-width:47rem;margin-bottom:clamp(2.5rem,5vw,3.5rem);}
+.route-intro h1{max-width:20ch;margin-bottom:1.2rem;}
+.route-intro .intro-copy{max-width:42rem;color:var(--ink-soft);font-size:1.1rem;margin:0;}
+.route-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 1.4rem;}
+.route-card{display:grid;grid-template-rows:subgrid;grid-row:span 5;background:var(--card);border:1px solid var(--line);border-top:3px solid #c0392b;padding:1.8rem 1.6rem;}
+.route-card .route-step{font-size:.73rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#c0392b;margin:0 0 1.3rem;}
+.route-card h2{font-size:clamp(1.6rem,2vw,1.85rem);line-height:1.18;max-width:19ch;}
+.route-card .route-description{margin:1.2rem 0 1.6rem;color:var(--ink-soft);font-size:1rem;line-height:1.6;}
+.route-cost{border-top:1px solid var(--line);padding-top:1.3rem;margin-bottom:1.4rem;}
+.route-price{font-family:var(--font-display);font-size:1.6rem;font-weight:700;margin:0;color:var(--ink);}
+.route-scope{font-size:.82rem;color:var(--muted);margin:.2rem 0 0;}
+.route-link{display:inline-flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.8rem;border-top:1px solid var(--line);color:var(--ink);font-size:.96rem;font-weight:600;text-decoration:none;}
+.route-link:hover{color:#c0392b;}
+.route-contact{margin-top:3rem;padding:2rem 2.2rem;background:var(--band);border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:2rem;}
+.route-contact h2{font-size:1.8rem;margin:0 0 .6rem;}
+.route-contact p{color:var(--ink-soft);margin:0;max-width:45rem;}
+.route-contact-action{flex:none;}
+.route-button{display:inline-flex;justify-content:center;align-items:center;gap:.8rem;background:#c0392b;border:1px solid #c0392b;color:white;padding:.85rem 1.3rem;text-decoration:none;font-weight:600;}
+.route-button:hover{background:#c0392b;box-shadow:0 5px 14px #0000001a;}
+.route-contact .route-call-note{margin-top:.7rem;font-size:.85rem;text-align:center;}
+@media(max-width:1000px){.route-cards{column-gap:1rem;}.route-card{padding:1.5rem 1.2rem;}.route-contact{align-items:flex-start;}.route-contact h2{font-size:1.6rem;}}
+@media(max-width:800px){.route-cards{grid-template-columns:1fr;gap:1rem;}.route-card{grid-template-rows:auto;grid-row:auto;}.route-card h2{max-width:none;}.route-card .route-description{max-width:55ch;}.route-contact{flex-direction:column;padding:1.6rem;}.route-contact-action{width:100%;}.route-button{width:100%;}.route-intro{margin-bottom:2rem;}}
 
 /* ============================ FOOTER ============================ */
 .site-footer{ border-top:1px solid var(--line); background:var(--band); font-size:.9rem; }
@@ -325,43 +215,12 @@ h3{ font-size:clamp(1.3rem,1.15rem + .7vw,1.6rem); line-height:1.18; }
   color:var(--muted); max-width:72ch; line-height:1.6; }
 .foot-copy{ margin:1.5rem 0 0; color:var(--muted); font-size:.82rem; }
 
-/* ============================ MOTION ============================ */
-.reveal{ opacity:0; transform:translateY(16px); transition:opacity .65s var(--ease), transform .65s var(--ease); }
-.reveal.shown{ opacity:1; transform:none; }
-[data-delay="1"]{ transition-delay:.07s; }
-[data-delay="2"]{ transition-delay:.14s; }
-
-@media (prefers-reduced-motion:reduce){
-  html{ scroll-behavior:auto; }
-  .reveal{ opacity:1; transform:none; transition:none; }
-  .card{ transition:border-color .18s, box-shadow .18s; }
-  .card:hover,.btn:hover,.btn:active{ transform:none; }
-  .btn:hover .ico{ transform:none; }
-}
-
-/* ============================ RESPONSIVE ============================ */
-@media (max-width:760px){ .groups{ grid-template-columns:1fr; gap:1.75rem; } }
-@media (max-width:820px){
-  .cards{ grid-template-columns:1fr; }
-  /* Comparison drops the grid completely rather than trying to override it.
-     The explicit row placement above uses :nth-child, which outranks any plain
-     ".ev-l li" override on specificity, so both columns kept landing in the
-     same cells and printed on top of each other. Switching the container to
-     block makes every grid-row and grid-column property inert, and normal
-     document order takes over: PainKiller heading, its six rows, then DockSync
-     heading and its six. */
-  .cmp{ display:block; }
-  .ev{ display:block; }
-  .cmp-rule{ display:none; }
-  .cmp-head-r{ margin-top:2.5rem; }
-}
-@media (max-width:560px){
-  .btn{ width:100%; justify-content:center; }
-}
 </style>
+<link rel="stylesheet" href="/assets/navigation-review.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX1GJKW2W"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6TX1GJKW2W');</script>
 </head>
 
-<body>
+<body class="pk-shell">
 <a class="skip" href="#main">Skip to content</a>
 
 <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
@@ -369,394 +228,48 @@ h3{ font-size:clamp(1.3rem,1.15rem + .7vw,1.6rem); line-height:1.18; }
   <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 </svg>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="wordmark" href="https://painkillerconsulting.co.uk/index.html">Pain<span class="k">Killer</span> Consulting</a>
-    <nav class="nav-desktop" aria-label="Primary">
-      <a href="https://painkillerconsulting.co.uk/services.html">Services</a>
-      <a href="https://painkillerconsulting.co.uk/audit.html">Audit</a>
-      <a href="https://painkillerconsulting.co.uk/scorecard.html">Scorecard</a>
-      <a href="https://painkillerconsulting.co.uk/results.html">Results</a>
-      <a href="https://painkillerconsulting.co.uk/tools.html">Tools</a>
-      <a href="https://painkillerconsulting.co.uk/about.html">About</a>
-      <!-- BOOKING LINK: Calendly, 30-minute event. Six places in this file use
-           it: here, the mobile nav, the escape line, section 4, the footer and
-           the JS talk route. Search the Calendly URL to find them all. -->
-      <a class="nav-cta" href="https://calendly.com/sam-painkillerconsulting/30min">Book Free Call</a>
-    </nav>
-    <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="navMobile">
-      <span class="sr">Menu</span>
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+<a href="#pk-main-content" class="pk-site-skip">Skip to content</a><header class="pk-site-header"><div class="pk-site-header-inner"><a href="/index.html" class="pk-site-logo" aria-label="PainKiller Consulting home">Pain<span>Killer</span> Consulting</a><button class="pk-site-menu-button" id="pk-menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="pk-site-navigation"><span class="pk-menu-label">Menu</span><span class="pk-site-menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button><nav class="pk-site-nav" id="pk-site-navigation" aria-label="Main navigation"><a href="/services.html">Services</a><a href="/results.html">Results</a><a href="/about.html">About</a><a href="/tools.html">Resources</a><a href="/book.html" class="pk-site-cta">Discuss your project</a></nav></div></header><div id="pk-main-content" tabindex="-1"></div>
+
+<main id="main" class="service-route-page">
+  <div class="wrap">
+    <div class="route-intro">
+      <p class="eyebrow">Find the right starting point</p>
+      <h1>What do you need to decide about your warehouse?</h1>
+      <p class="intro-copy">Choose the closest starting point. Each service has a clear purpose, with the scope and fee agreed before work begins.</p>
+    </div>
+    <div class="route-cards" aria-label="Three ways to work together">
+      <article class="route-card">
+        <p class="route-step">01 · Understand your options</p>
+        <h2>Warehouse Decision Review</h2>
+        <p class="route-description">You need to decide what to change or where to invest. Review one site and one principal decision, compare realistic options and agree the next step.</p>
+        <div class="route-cost"><p class="route-price">From £950</p><p class="route-scope">One site</p></div>
+        <a class="route-link" href="audit.html" aria-label="Explore the Warehouse Decision Review">Explore the review <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="route-card">
+        <p class="route-step">02 · Plan your space</p>
+        <h2>Warehouse Capacity &amp; Layout Planning</h2>
+        <p class="route-description">Your site feels full, or you are planning a move. Turn operating requirements into capacity estimates, layout options and a practical plan.</p>
+        <div class="route-cost"><p class="route-price">From £3,500</p><p class="route-scope">Scope agreed for your project</p></div>
+        <a class="route-link" href="capacity-layout.html" aria-label="Explore Warehouse Capacity and Layout Planning">Explore layout planning <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="route-card">
+        <p class="route-step">03 · Put change into practice</p>
+        <h2>Warehouse Improvement &amp; Implementation</h2>
+        <p class="route-description">You know what needs to improve and want help making it work. Pilot an agreed change, support your team and review progress against a baseline.</p>
+        <div class="route-cost"><p class="route-price">From £3,000</p><p class="route-scope">Scope agreed for your project</p></div>
+        <a class="route-link" href="transformation.html" aria-label="Explore Warehouse Improvement and Implementation">Explore implementation <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+    <section class="route-contact" aria-labelledby="route-contact-title">
+      <div><h2 id="route-contact-title">Not sure where to start?</h2><p>Tell Sam what is changing and when you need an answer. The first conversation will help establish which support would be useful.</p></div>
+      <div class="route-contact-action"><a class="route-button" href="book.html">Discuss your project <span aria-hidden="true">→</span></a><p class="route-call-note">Free 20-minute diagnostic call</p></div>
+    </section>
   </div>
-  <nav class="nav-mobile" id="navMobile" aria-label="Primary, mobile">
-    <ul class="wrap">
-      <li><a href="https://painkillerconsulting.co.uk/services.html">Services</a></li>
-      <li><a href="https://painkillerconsulting.co.uk/audit.html">Audit</a></li>
-      <li><a href="https://painkillerconsulting.co.uk/scorecard.html">Scorecard</a></li>
-      <li><a href="https://painkillerconsulting.co.uk/results.html">Results</a></li>
-      <li><a href="https://painkillerconsulting.co.uk/tools.html">Tools</a></li>
-      <li><a href="https://painkillerconsulting.co.uk/about.html">About</a></li>
-      <!-- BOOKING LINK -->
-      <li><a href="https://calendly.com/sam-painkillerconsulting/30min">Book Free Call</a></li>
-    </ul>
-  </nav>
-</header>
-
-<main id="main">
-
-  <!-- ═══════════════ 1 · THE QUESTION ═══════════════ -->
-  <section class="wrap select-band" aria-labelledby="q">
-    <div class="select-head">
-      <p class="eyebrow reveal">Find the right starting point</p>
-      <h1 id="q" class="reveal" data-delay="1">What are you trying to solve?</h1>
-    </div>
-
-    <div class="groups reveal" data-delay="2">
-      <div>
-        <p class="group-label" id="g1">Cost, labour and flow</p>
-        <div class="opts" role="group" aria-labelledby="g1">
-          <button class="opt" type="button" aria-pressed="false" data-key="overtime">Overtime that won't clear</button>
-          <button class="opt" type="button" aria-pressed="false" data-key="pickrate">Pick rates have plateaued</button>
-          <button class="opt" type="button" aria-pressed="false" data-key="cost">Costs rising, cause unclear</button>
-          <button class="opt" type="button" aria-pressed="false" data-key="goodsin">Goods-in backing up</button>
-        </div>
-      </div>
-      <div>
-        <p class="group-label" id="g2">Inbound and the dock</p>
-        <div class="opts" role="group" aria-labelledby="g2">
-          <button class="opt" type="button" aria-pressed="false" data-key="queue">Vehicles queuing at the gate</button>
-          <button class="opt" type="button" aria-pressed="false" data-key="booking">Phone and spreadsheet bookings</button>
-          <button class="opt" type="button" aria-pressed="false" data-key="visibility">No live view of the bays</button>
-          <button class="opt" type="button" aria-pressed="false" data-key="noshow">No-shows and missed slots</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="answer" id="answer" role="status" aria-live="polite">
-      <p class="answer-empty">Pick the one that sounds most like your week.</p>
-    </div>
-
-    <!-- BOOKING LINK -->
-    <p class="escape">None of these? <a href="https://calendly.com/sam-painkillerconsulting/30min">Start with a 20-minute call</a> and we'll work out which it is.</p>
-  </section>
-
-  <!-- ═══════════════ EXPERIENCE STRIP ═══════════════
-       Label and company list match the live About page exactly. This is
-       employment experience, not a client list. Do not reword it into one. -->
-  <section class="proof reveal" aria-label="Operations experience">
-    <div class="wrap">
-      <p class="proof-label">Operations experience across</p>
-      <p class="proof-names">
-        <span>Aldi</span><span>Lidl</span><span>British Airways</span><span>WHSmith</span><span>ZF Automotive</span><span>Hayman's</span><span>Kimia</span>
-      </p>
-    </div>
-  </section>
-
-  <!-- ═══════════════ 2 · TWO PATHS ═══════════════ -->
-  <section class="band" id="paths" aria-label="The two routes">
-    <div class="wrap">
-      <div class="cards">
-
-        <article class="card consulting reveal" id="card-consulting" tabindex="-1" aria-labelledby="cc-title">
-          <span class="card-icon" aria-hidden="true">
-            <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="24" cy="24" r="18"/><path d="M31.5 16.5 27 27l-10.5 4.5L21 21z"/>
-              <circle cx="24" cy="24" r="1.6" fill="currentColor" stroke="none"/>
-            </svg>
-          </span>
-          <p class="eyebrow">Human expertise</p>
-          <h3 id="cc-title">I need an expert on the floor.</h3>
-          <p>For operations that need fresh thinking: warehouse optimisation, cost reduction, process improvement, or an experienced pair of eyes to find the opportunities you're too close to see.</p>
-          <div class="card-cta">
-            <a class="btn" href="https://painkillerconsulting.co.uk/index.html">
-              Explore PainKiller Consulting
-              <svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
-            </a>
-          </div>
-        </article>
-
-        <article class="card software reveal" id="card-software" data-delay="1" tabindex="-1" aria-labelledby="cs-title">
-          <span class="card-icon" aria-hidden="true">
-            <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="7" y="10" width="34" height="30" rx="2"/><path d="M7 18h34M16 7v6M32 7v6"/>
-              <path d="M14 26h6M14 33h6M28 26h6"/><path d="M27.5 33.5l2 2 4-4"/>
-            </svg>
-          </span>
-          <p class="eyebrow">Technology</p>
-          <h3 id="cs-title">I need software to run the dock.</h3>
-          <p>For warehouses fighting supplier bookings, loading-bay chaos, inbound scheduling, driver check-in and the manual admin that comes with all of it.</p>
-
-          <!-- ▼ REAL DOCKSYNC SCREENSHOT SLOT. Uncomment when you have one.
-               An actual bay-schedule view, not a mock-up.
-          <img src="docksync-schedule.webp"
-               alt="DockSync bay schedule showing booked inbound slots across four loading bays."
-               width="1200" height="750" loading="lazy" decoding="async"
-               style="border:1px solid var(--line);border-radius:var(--radius);margin-bottom:1.9rem">
-          -->
-
-          <div class="card-cta">
-            <a class="btn" href="https://docksync.app" rel="noopener">
-              Explore DockSync
-              <svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
-            </a>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════ 3 · COMPARISON ═══════════════
-       Six rows against six, each pair level. Every PainKiller figure is taken
-       from the live site's published results and terms. The DockSync column
-       states mechanism, because no verified DockSync figures exist yet; each
-       row carries a METRIC marker showing where a real number belongs. -->
-  <section class="band compare-band" aria-labelledby="compare-title">
-    <div class="wrap">
-      <div class="compare-head reveal">
-        <p class="eyebrow">How they differ</p>
-        <h2 id="compare-title">Two ways to fix the same operation.</h2>
-      </div>
-
-      <div class="cmp reveal">
-        <div class="cmp-head cmp-head-l">
-          <h3>PainKiller Consulting</h3>
-          <p class="sub">Human expertise</p>
-        </div>
-
-        <ul class="ev ev-l" role="list">
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Site audits</span>
-            <span class="ev-d">One day on your floor, then written findings in <span class="ev-n">7 working days</span>: every bottleneck, quick win and risk flag, in priority order.</span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Cost reduction</span>
-            <span class="ev-d"><span class="ev-n">17% less overtime</span> at a multi-shift site of 80+ staff. The cause was planning gaps and handover failures between shifts, not real volume.</span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Process optimisation</span>
-            <span class="ev-d"><span class="ev-n">22% higher pick rate</span> at a retail fulfilment site on the same headcount, once slotting and travel distance were put right.</span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Inbound flow</span>
-            <span class="ev-d"><span class="ev-n">28% faster goods-in to shelf</span> at a high-throughput FMCG operation, within six weeks of redesigning the intake handoffs.</span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Warehouse transformation</span>
-            <span class="ev-d">A <span class="ev-n">90-day programme</span>, two or three days a week embedded on site. Findings get implemented rather than filed.</span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Zero-risk guarantee</span>
-            <span class="ev-d">If the audit doesn't identify savings worth <span class="ev-n">more than its fee</span>, the second instalment is waived. You keep the report either way.</span></span></li>
-        </ul>
-
-        <div class="cmp-rule" aria-hidden="true"></div>
-
-        <div class="cmp-head cmp-head-r">
-          <h3>DockSync</h3>
-          <p class="sub">Technology</p>
-        </div>
-
-        <ul class="ev ev-r" role="list">
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Supplier self-booking</span>
-            <span class="ev-d">Suppliers choose their own slot against live bay capacity. The phone stops ringing and the booking spreadsheet disappears.
-            <!-- METRIC: admin hours saved per week --></span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Dock scheduling</span>
-            <span class="ev-d">Every bay, every shift, planned on one screen before the day starts, so goods-in knows what's coming and when.
-            <!-- METRIC: % of inbound arriving in a booked slot --></span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Live bay visibility</span>
-            <span class="ev-d">See what's on each bay as it happens instead of in tomorrow's report. Reallocate before a queue forms in the yard.
-            <!-- METRIC: average vehicle turnaround time --></span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">QR driver check-in</span>
-            <span class="ev-d">Drivers check themselves in on arrival. The yard knows who's on site without a clipboard, and every arrival time is logged automatically.
-            <!-- METRIC: minutes saved per arrival at the gate --></span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Automated reminders</span>
-            <span class="ev-d">Slot confirmations and reminders go out without anyone chasing them, which is what brings no-shows and late arrivals down.
-            <!-- METRIC: reduction in no-show rate --></span></span></li>
-
-          <li><svg class="tick" aria-hidden="true"><use href="#i-tick"/></svg>
-            <span><span class="ev-t">Performance reporting</span>
-            <span class="ev-d">Turnaround, on-time arrivals and no-shows measured per supplier. Evidence for the conversations you're currently having from memory.
-            <!-- METRIC: on-time arrival % by supplier --></span></span></li>
-        </ul>
-      </div>
-
-      <div class="compare-foot reveal">
-        <p>Many operations use both. <strong>PainKiller Consulting</strong> improves the operation. <strong>DockSync</strong> helps sustain those improvements, every shift and every day.</p>
-        <span class="src">Client results anonymised. Sector, site size and context available on request.</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════ 4 · REASSURANCE ═══════════════ -->
-  <section class="band talk-band" id="talk" tabindex="-1" aria-labelledby="talk-title">
-    <div class="wrap">
-      <div class="talk-grid">
-
-        <figure class="portrait reveal">
-          <picture>
-            <source type="image/webp" srcset="founder-900.webp 900w, founder-1400.webp 1400w" sizes="(max-width:860px) 100vw, 40vw">
-            <img src="founder-900.jpeg" srcset="founder-900.jpeg 900w, founder-1400.jpeg 1400w"
-                 sizes="(max-width:860px) 100vw, 40vw" width="1400" height="933" loading="lazy" decoding="async"
-                 alt="Sam Mustatea, founder of PainKiller Consulting.">
-          </picture>
-          <figcaption>
-            <span class="cap-name">Sam Mustatea</span>
-            <span class="cap-role">Founder &middot; PainKiller Consulting</span>
-          </figcaption>
-          <!-- Facts below are the live About page's own published wording, kept
-               as employment experience rather than client outcomes. -->
-          <p class="bio"><span class="ev-n">10+ years on the inside</span>, not watching from a meeting room. Sam ran an Aldi regional distribution centre through Covid, delivering to <span class="ev-n">110 supermarkets</span>, 16 hours a day. Then led project work across <span class="ev-n">14 Lidl regional distribution centres</span>.</p>
-        </figure>
-
-        <div class="talk-copy reveal" data-delay="1">
-          <p class="eyebrow ruled">Still weighing it up</p>
-          <h2 id="talk-title">Not sure which is right?</h2>
-          <p class="talk-body">Start with a conversation. Twenty minutes on your operation, what isn't working, and which of these actually fits. We'll tell you if it's neither.</p>
-          <!-- BOOKING LINK -->
-          <a class="btn" href="https://calendly.com/sam-painkillerconsulting/30min">
-            Book a free call
-            <svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
-          </a>
-          <p class="talk-fine">No pitch, no obligation. PainKiller doesn't resell software or earn referral fees, including for DockSync. If the right answer is something you can fix in-house, that's what you'll be told.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
 </main>
 
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <a class="wordmark" href="https://painkillerconsulting.co.uk/index.html">Pain<span class="k">Killer</span> Consulting</a>
-        <p>Warehouse operations consultancy. UK-based.</p>
-      </div>
-      <nav class="foot-links" aria-label="Footer">
-        <a href="https://painkillerconsulting.co.uk/services.html">Services</a>
-        <a href="https://painkillerconsulting.co.uk/audit.html">On-Site Audit</a>
-        <a href="https://painkillerconsulting.co.uk/scorecard.html">Scorecard</a>
-        <a href="https://painkillerconsulting.co.uk/results.html">Results</a>
-        <a href="https://painkillerconsulting.co.uk/tools.html">Operational Tools</a>
-        <a href="https://painkillerconsulting.co.uk/about.html">About</a>
-        <a href="https://calendly.com/sam-painkillerconsulting/30min">Book a Call</a>
-        <a href="https://docksync.app" rel="noopener">DockSync</a>
-      </nav>
-    </div>
+<footer class="pk-site-footer"><div class="pk-site-footer-inner"><div class="pk-site-footer-grid"><div><a href="/index.html" class="pk-site-logo">Pain<span>Killer</span> Consulting</a><p>Practical advice for warehouse capacity, layout and operational improvement.</p><div class="pk-site-contact"><a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a><a href="tel:+443333390617">0333 339 0617</a><a href="https://www.linkedin.com/company/painkillerconsulting" rel="noopener" target="_blank">LinkedIn</a></div></div><div><h2>Work with Sam</h2><nav class="pk-site-footer-links" aria-label="Company"><a href="/services.html">Services</a><a href="/results.html">Results</a><a href="/about.html">About</a><a href="/book.html">Discuss your project</a></nav></div><div><h2>Resources and support</h2><nav class="pk-site-footer-links" aria-label="Resources"><a href="/tools.html">All resources</a><a href="/blog/">Warehouse guides</a><a href="/tools.html#toolkit-signup">Free Operations Toolkit</a><a href="/retainer.html">Existing-client support</a><a href="/docksync.html">DockSync</a></nav></div></div><div class="pk-site-footer-bottom"><span>© 2026 PainKiller Consulting.</span><div class="pk-site-footer-legal"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/cookies.html">Cookies</a><button type="button" data-cookie-settings>Cookie settings</button></div></div></div></footer>
 
-    <p class="foot-contact">
-      <a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a>
-      <a href="tel:03333390617">0333 339 0617</a>
-      <a href="https://www.linkedin.com/company/painkillerconsulting" rel="noopener">LinkedIn</a>
-    </p>
 
-    <p class="foot-note">DockSync is a separate product, run independently. PainKiller Consulting doesn't earn a referral fee for pointing you there. It's mentioned because it solves a specific problem that audits regularly surface.</p>
 
-    <p class="foot-copy">&copy; 2026 PainKiller Consulting. All rights reserved. &nbsp;&middot;&nbsp;
-      <a href="https://painkillerconsulting.co.uk/privacy.html">Privacy Policy</a> &nbsp;&middot;&nbsp;
-      <a href="https://painkillerconsulting.co.uk/terms.html">Terms &amp; Conditions</a> &nbsp;&middot;&nbsp;
-      <a href="https://painkillerconsulting.co.uk/cookies.html">Cookies</a> &nbsp;&middot;&nbsp;
-      <!-- Withdrawing consent must be as easy as giving it. This reopens the panel. -->
-      <a href="#" data-cookie-settings>Cookie settings</a>
-    </p>
-  </div>
-</footer>
-
-<script>
-(function(){
-  "use strict";
-  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  var toggle = document.getElementById("navToggle"), panel = document.getElementById("navMobile");
-  function setNav(open){ panel.classList.toggle("open", open); toggle.setAttribute("aria-expanded", open?"true":"false"); }
-  if (toggle && panel){
-    toggle.addEventListener("click", function(){ setNav(toggle.getAttribute("aria-expanded") !== "true"); });
-    document.addEventListener("keydown", function(e){
-      if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true"){ setNav(false); toggle.focus(); }
-    });
-    document.addEventListener("click", function(e){
-      if (panel.classList.contains("open") && !panel.contains(e.target) && !toggle.contains(e.target)) setNav(false);
-    });
-  }
-
-  var revealables = document.querySelectorAll(".reveal");
-  if (reduce || !("IntersectionObserver" in window)){
-    Array.prototype.forEach.call(revealables, function(el){ el.classList.add("shown"); });
-  } else {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){ if (en.isIntersecting){ en.target.classList.add("shown"); io.unobserve(en.target); } });
-    }, { threshold:0.1, rootMargin:"0px 0px -6% 0px" });
-    Array.prototype.forEach.call(revealables, function(el){ io.observe(el); });
-  }
-
-  /* One tap gives an operator's read plus the destination itself, so nobody has
-     to scroll to find the next step. */
-  var ROUTES = {
-    consulting: { label:"Explore PainKiller Consulting", href:"https://painkillerconsulting.co.uk/index.html", card:"card-consulting", ext:false },
-    software:   { label:"Explore DockSync",              href:"https://docksync.app",                          card:"card-software",   ext:true },
-    /* BOOKING LINK */
-    talk:       { label:"Book a free call",              href:"https://calendly.com/sam-painkillerconsulting/30min", card:null, ext:true }
-  };
-
-  var ANSWERS = {
-    overtime:   { route:"consulting", text:'Overtime that won\u2019t clear is almost never a headcount problem. It\u2019s usually flow: wasted movement, handover gaps, the same bottleneck repeating every shift. At one multi-shift site of 80+ staff, rebuilding the shift structure took <span class="zone">17% off the overtime bill</span>.' },
-    pickrate:   { route:"consulting", text:'Plateaued pick rates usually trace back to slotting and travel distance rather than picker effort, which is why more training rarely shifts them. Restructuring the picking logic at a retail fulfilment site produced <span class="zone">22% more picks on the same headcount</span>.' },
-    cost:       { route:"consulting", text:'When costs climb and nobody can point at why, it\u2019s usually several small losses spread across the operation rather than one big one. That\u2019s what a day on the floor is for. You get <span class="zone">written findings in 7 working days</span>, in priority order.' },
-    goodsin:    { route:"consulting", text:'Backlogs at goods-in ripple into everything downstream. Sometimes the intake process is the cause. Sometimes it\u2019s vehicles arriving unbooked. Worth knowing which before you buy anything. Redesigning the handoffs at one FMCG site cut goods-in to shelf by <span class="zone">28%</span>.' },
-    queue:      { route:"software",   text:'Queuing in the yard means arrivals aren\u2019t being controlled. <span class="zone">Booked slots and live bay visibility</span> deal with that directly, without changing anything else about how you run the floor.' },
-    booking:    { route:"software",   text:'Phone-and-spreadsheet booking is where most dock problems start, and it costs you admin hours every single day. Let suppliers <span class="zone">book their own slots</span> against your bay capacity and most of that goes away.' },
-    visibility: { route:"software",   text:'If you can\u2019t see the bays in real time, you\u2019re managing the dock after the fact. <span class="zone">Live bay status</span> lets you reallocate before a queue forms, rather than explaining it afterwards.' },
-    noshow:     { route:"software",   text:'No-shows and missed slots are usually a communication failure, not a carrier problem. <span class="zone">Automated confirmations and reminders</span> fix most of it, and the reporting shows which suppliers are actually the issue.' }
-  };
-
-  var opts   = Array.prototype.slice.call(document.querySelectorAll(".opt"));
-  var answer = document.getElementById("answer");
-  var cardC  = document.getElementById("card-consulting");
-  var cardS  = document.getElementById("card-software");
-  var EMPTY  = '<p class="answer-empty">Pick the one that sounds most like your week.</p>';
-
-  function clearCards(){
-    if (cardC) cardC.classList.remove("recommended");
-    if (cardS) cardS.classList.remove("recommended");
-  }
-
-  opts.forEach(function(opt){
-    opt.addEventListener("click", function(){
-      var on = opt.getAttribute("aria-pressed") === "true";
-      opts.forEach(function(o){ o.setAttribute("aria-pressed","false"); });
-      clearCards();
-      if (on){ answer.innerHTML = EMPTY; return; }
-
-      opt.setAttribute("aria-pressed","true");
-      var a = ANSWERS[opt.getAttribute("data-key")];
-      if (!a){ answer.innerHTML = EMPTY; return; }
-      var r = ROUTES[a.route];
-
-      answer.innerHTML =
-        '<div class="answer-inner"><p>' + a.text + '</p>' +
-        '<a class="btn" href="' + r.href + '"' + (r.ext ? ' rel="noopener"' : '') + '>' + r.label +
-        '<svg class="ico" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>';
-
-      if (r.card){
-        var c = document.getElementById(r.card);
-        if (c) c.classList.add("recommended");
-      }
-    });
-  });
-})();
-</script>
-
-</body>
+<script src="/assets/navigation-review.js"></script></body>
 </html>

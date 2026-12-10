@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/consent.js"></script>
   <!-- Cookie consent. Must load before the Google tag. Sets the Consent Mode v2
        defaults itself. Same one line on every page. -->
-  <script src="/consent.js"></script>
+  
 
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Warehouse Consulting Services — PainKiller Consulting</title>
@@ -12,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
-    :root { --ink:#1A1A18;--ink-mid:#4A4A46;--ink-light:#8A8A84;--paper:#FAFAF7;--paper-mid:#F2F2ED;--paper-dark:#E8E8E2;--rule:#DDDDD6;--red:#C0392B;--red-light:#F5EAE9;--font-serif:'Playfair Display',Georgia,serif;--font-sans:'DM Sans',system-ui,sans-serif; }
+    :root { --ink:#1A1A18;--ink-mid:#4A4A46;--ink-light:#8A8A84;--paper:#FAFAF7;--paper-mid:#F2F2ED;--paper-dark:#E8E8E2;--rule:#DDDDD6;--red:#C0392B;--red-light:#f2f2ed;--font-serif:'Playfair Display',Georgia,serif;--font-sans:'DM Sans',system-ui,sans-serif; }
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     html{scroll-behavior:smooth;}
     body{background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;}
@@ -49,7 +50,7 @@
     .service-stack{display:flex;flex-direction:column;gap:2px;margin-top:0;}
     .service-card{background:var(--paper);border:1px solid var(--rule);padding:40px 40px;display:grid;grid-template-columns:1fr 160px 200px;gap:40px;align-items:start;transition:border-color 0.2s;}
     .service-card:hover{border-color:var(--ink-light);}
-    .service-card.featured{background:var(--red-light);border-color:rgba(192,57,43,0.2);}
+    .service-card.featured{background:var(--red-light);border-color:#ddddd6;}
     .service-tag{font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--ink-light);margin-bottom:8px;}
     .service-card.featured .service-tag{color:var(--red);}
     .service-name{font-family:var(--font-serif);font-size:1.5rem;font-weight:700;letter-spacing:-0.02em;color:var(--ink);margin-bottom:12px;}
@@ -64,7 +65,7 @@
     .service-cta-primary{display:block;text-align:center;padding:12px 20px;background:var(--ink);color:var(--paper);font-weight:600;font-size:0.85rem;transition:background 0.2s;}
     .service-cta-primary:hover{background:#333330;}
     .featured .service-cta-primary{background:var(--red);}
-    .featured .service-cta-primary:hover{background:#A93226;}
+    .featured .service-cta-primary:hover{background:#c0392b;}
     .service-cta-secondary{display:block;text-align:center;padding:10px 20px;border:1px solid var(--rule);color:var(--ink-mid);font-size:0.82rem;transition:all 0.2s;}
     .service-cta-secondary:hover{border-color:var(--ink);color:var(--ink);}
     .badge{display:inline-block;background:var(--red);color:white;font-size:0.62rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:3px 7px;margin-left:8px;vertical-align:middle;position:relative;top:-2px;font-family:var(--font-sans);}
@@ -103,15 +104,10 @@
   </style>
 
   <!-- Google tag (gtag.js) — Google Analytics 4 -->
-  <script src="/consent.js"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX1GJKW2W"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-6TX1GJKW2W');
-  </script>
+  
+  
 <style id="service-overview-styles">
-.pk-service-page{--pk-ink:#1a1a18;--pk-mid:#4a4a46;--pk-muted:#686861;--pk-paper:#fafaf7;--pk-tint:#f2f2ed;--pk-rule:#ddddd6;--pk-red:#c0392b;--pk-red-hover:#9d2d22;--pk-red-text:#a82f24;--pk-warm:#f7e7e3;--pk-warm-rule:#e6b8b0;--pk-serif:'Playfair Display',Georgia,serif;--pk-sans:'DM Sans',system-ui,sans-serif}
+.pk-service-page{--pk-ink:#1a1a18;--pk-mid:#4a4a46;--pk-muted:#686861;--pk-paper:#fafaf7;--pk-tint:#f2f2ed;--pk-rule:#ddddd6;--pk-red:#c0392b;--pk-red-hover:#c0392b;--pk-red-text:#c0392b;--pk-warm:#f2f2ed;--pk-warm-rule:#ddddd6;--pk-serif:'Playfair Display',Georgia,serif;--pk-sans:'DM Sans',system-ui,sans-serif}
 .pk-service-page{margin:0;background:var(--pk-paper);color:var(--pk-ink);font-family:var(--pk-sans);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
 .pk-service-page *,.pk-service-page *::before,.pk-service-page *::after{box-sizing:border-box}
 .pk-service-page h1,.pk-service-page h2,.pk-service-page h3,.pk-service-page p{margin:0}
@@ -405,34 +401,14 @@
 .pk-services-overview .faq-q{margin-bottom:10px}
 @media(max-width:600px){.pk-services-overview .pk-service-row{padding:26px 22px}.pk-services-overview .pk-service-row h2{font-size:1.65rem}}
 </style>
+<link rel="stylesheet" href="/assets/navigation-review.css"><link rel="stylesheet" href="/assets/service-options.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX1GJKW2W"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6TX1GJKW2W');</script>
 </head>
-<body>
-<div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-close" id="mobileClose">✕</button>
-  <a href="index.html">Home</a>
-  <a href="services.html">Services</a>
-  <a href="audit.html">Audit</a>
-  <a href="scorecard.html">Scorecard</a>
-  <a href="results.html">Results</a>
-  <a href="tools.html">Tools</a>
-  <a href="about.html">About</a>
-  <a href="book.html">Book a Call</a>
-</div>
-<nav><div class="container"><div class="nav-inner">
-  <a href="index.html" class="nav-logo">Pain<span>Killer</span> Consulting</a>
-  <ul class="nav-links">
-    <li><a href="services.html" class="active">Services</a></li>
-    <li><a href="audit.html">Audit</a></li>
-    <li><a href="scorecard.html">Scorecard</a></li>
-    <li><a href="results.html">Results</a></li>
-    <li><a href="tools.html">Tools</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="book.html" class="nav-cta">Book Free Call</a></li>
-  </ul>
-  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
-</div></div></nav>
+<body class="pk-shell">
 
-<main id="main" class="pk-service-page pk-services-overview"><section class="pk-hero"><div class="pk-wrap"><div class="pk-intro"><span class="pk-eyebrow">Services</span><h1>Warehouse support from the first decision to implementation.</h1><p class="pk-lead">Choose a focused review, a capacity and layout project, or support to put agreed changes into operation. Each engagement has a defined scope, fee, deliverables and support points.</p></div></div></section><section class="pk-section"><div class="pk-wrap"><article class="pk-service-row pk-service-row--featured"><div><span class="pk-badge">Flagship review</span><h2>Warehouse Decision Review</h2><p class="pk-price">from £950</p><p class="pk-small">One site</p></div><div><p class="pk-fit">Start here when the decision is still unclear.</p><p>For an owner or operations leader weighing up more space, labour or an operational change.</p><ul><li>One on-site day and review of agreed data</li><li>Current approach compared with up to two options</li><li>Written decision pack and prioritised actions</li></ul><p class="pk-card-support"><strong>Support</strong>One on-site day plus a 45-minute decision discussion after the pack.</p><a class="pk-text-link" href="/audit.html">Explore the Decision Review →</a></div></article><article class="pk-service-row"><div><span class="pk-eyebrow red">02 · Plan the operation</span><h2>Warehouse Capacity &amp; Layout Planning</h2><p class="pk-price">From £3,500</p><p class="pk-small">Usually 2–4 weeks from agreed inputs</p></div><div><p>For a business planning growth, a new warehouse or changes to its existing layout.</p><ul><li>Capacity model and concept layout options</li><li>Operating flow and indicative investment comparison</li><li>Staged implementation roadmap</li></ul><p class="pk-card-support"><strong>Support</strong>Project check-ins and a review workshop over the agreed 2–4 week plan.</p><a class="pk-text-link" href="/capacity-layout.html">Explore Capacity &amp; Layout Planning →</a></div></article><article class="pk-service-row"><div><span class="pk-eyebrow red">03 · Put changes into practice</span><h2>Warehouse Improvement &amp; Implementation</h2><p class="pk-price">From £3,000</p><p class="pk-small">Defined assignment over 4–6 weeks</p></div><div><p>For a team with an agreed priority that needs practical support alongside daily operations.</p><ul><li>A pilot in one operating area</li><li>Working procedures and supervisor briefing</li><li>Review of observed results against a baseline</li></ul><p class="pk-card-support"><strong>Support</strong>Up to two on-site days and four scheduled remote progress reviews.</p><a class="pk-text-link" href="/transformation.html">Explore Implementation Support →</a></div></article><div class="pk-support-note"><strong>Direct, defined support</strong><p>Sam leads every engagement personally. The proposal confirms the meetings, site time, review points and deliverables included before the work starts.</p></div><p class="pk-small">Fees cover the agreed scope. Any travel costs and applicable VAT are confirmed in writing before you book.</p></div></section><section class="pk-section pk-tint"><div class="pk-wrap pk-prose"><h2>Already know what you need?</h2><p>You can start with design or implementation. A separate review is only proposed when it helps answer an unresolved question.</p><p>Projects involving warehouse moves, systems requirements or logistics tenders can be scoped separately. Where the work requires specialist technical input, we agree who will provide it and how it will be managed.</p></div></section><section class="pk-section pk-tint"><div class="pk-wrap">
+<a href="#pk-main-content" class="pk-site-skip">Skip to content</a><header class="pk-site-header"><div class="pk-site-header-inner"><a href="/index.html" class="pk-site-logo" aria-label="PainKiller Consulting home">Pain<span>Killer</span> Consulting</a><button class="pk-site-menu-button" id="pk-menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="pk-site-navigation"><span class="pk-menu-label">Menu</span><span class="pk-site-menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button><nav class="pk-site-nav" id="pk-site-navigation" aria-label="Main navigation"><a href="/services.html" aria-current="page">Services</a><a href="/results.html">Results</a><a href="/about.html">About</a><a href="/tools.html">Resources</a><a href="/book.html" class="pk-site-cta">Discuss your project</a></nav></div></header><div id="pk-main-content" tabindex="-1"></div>
+
+<main id="main" class="pk-service-page pk-services-overview"><section class="pk-hero"><div class="pk-wrap"><div class="pk-intro"><span class="pk-eyebrow">Services</span><h1>Warehouse support from the first decision to implementation.</h1><p class="pk-lead">Choose a focused review, a capacity and layout project, or support to put agreed changes into operation. Each engagement has a defined scope, fee, deliverables and support points.</p></div></div></section><section class="pk-section"><div class="pk-wrap"><article class="pk-service-row pk-service-row--featured"><div><span class="pk-badge">Flagship review</span><h2>Warehouse Decision Review</h2><p class="pk-price">From £950</p><p class="pk-small">One site</p></div><div><p class="pk-fit">Start here when the decision is still unclear.</p><p>For an owner or operations leader weighing up more space, labour or an operational change.</p><ul><li>One on-site day and review of agreed data</li><li>Current approach compared with up to two options</li><li>Written decision pack and prioritised actions</li></ul><p class="pk-card-support"><strong>Support</strong>One on-site day plus a 45-minute decision discussion after the pack.</p><a class="pk-text-link" href="/audit.html">Explore the Decision Review →</a></div></article><div class="pk-project-pair" role="group" aria-labelledby="services-project-label"><div class="pk-project-pair-heading"><div><p class="pk-eyebrow" id="services-project-label">Project support</p><p class="pk-project-pair-title">Plan the operation. Put the change into practice.</p></div><p>Choose the support you need, or bring both into one phased proposal.</p></div><article class="pk-service-row"><div><span class="pk-eyebrow red">02 · Plan the operation</span><h2>Warehouse Capacity &amp; Layout Planning</h2><p class="pk-price">From £3,500</p><p class="pk-small">Usually 2–4 weeks from agreed inputs</p></div><div><p>For a business planning growth, a new warehouse or changes to its existing layout.</p><ul><li>Capacity model and concept layout options</li><li>Operating flow and indicative investment comparison</li><li>Staged implementation roadmap</li></ul><p class="pk-card-support"><strong>Support</strong>Project check-ins and a review workshop over the agreed 2–4 week plan.</p><a class="pk-text-link" href="/capacity-layout.html">Explore Capacity &amp; Layout Planning →</a></div></article><article class="pk-service-row"><div><span class="pk-eyebrow red">03 · Put changes into practice</span><h2>Warehouse Improvement &amp; Implementation</h2><p class="pk-price">From £3,000</p><p class="pk-small">Defined assignment over 4–6 weeks</p></div><div><p>For a team with an agreed priority that needs practical support alongside daily operations.</p><ul><li>A pilot in one operating area</li><li>Working procedures and supervisor briefing</li><li>Review of observed results against a baseline</li></ul><p class="pk-card-support"><strong>Support</strong>Up to two on-site days and four scheduled remote progress reviews.</p><a class="pk-text-link" href="/transformation.html">Explore Implementation Support →</a></div></article><p class="pk-project-pair-note">Each project has its own scope and fee. If you need both, we agree the phases and shared work in one proposal.</p></div><div class="pk-support-note"><strong>Direct, defined support</strong><p>Sam leads every engagement personally. The proposal confirms the meetings, site time, review points and deliverables included before the work starts.</p></div><p class="pk-small">Fees cover the agreed scope. Any travel costs and applicable VAT are confirmed in writing before you book.</p><aside class="pk-toolkit-invite" aria-labelledby="free-toolkit-title"><div><p class="pk-toolkit-label">Free resource</p><h3 id="free-toolkit-title">Start with your own operation.</h3><p>Get the Warehouse Operations Toolkit: five practical templates for labour, slotting, KPIs, goods-in and shift handovers.</p></div><a class="pk-toolkit-link" href="/tools.html#toolkit-signup">Get the free toolkit <span aria-hidden="true">→</span></a></aside></div></section><section class="pk-section pk-partner-section" id="logistics-partner-support" aria-labelledby="partner-section-title"><div class="pk-wrap"><div class="pk-partner-intro"><span class="pk-eyebrow">Specialist support</span><h2 id="partner-section-title">Planning to outsource or change logistics partner?</h2><p>Choose the right warehousing or distribution partner before committing to a contract.</p></div><div class="pk-partner-offer"><div class="pk-partner-offer-main"><h3>Logistics Partner Selection &amp; Tender Support</h3><p>For retailers, manufacturers and distributors reviewing an existing provider, outsourcing for the first time or arranging additional capacity.</p><ul><li>A clear operational brief and provider shortlist</li><li>Comparable proposals, costs and service commitments</li><li>A recommendation and practical transition priorities</li></ul><a class="pk-text-link" href="/logistics-partner-selection.html">Explore partner selection</a></div><div class="pk-partner-offer-aside"><p class="pk-partner-fee-label">Your engagement</p><p class="pk-partner-fee">Fixed fee after scoping</p><p>Compare existing proposals or agree support for the full tender process.</p><a class="pk-button" href="/book.html">Discuss your project</a><p class="pk-small">Free 20-minute diagnostic call</p></div></div></div></section><section class="pk-section pk-tint"><div class="pk-wrap pk-prose"><h2>Already know what you need?</h2><p>You can start with design or implementation. A separate review is only proposed when it helps answer an unresolved question.</p><p>Projects involving warehouse moves, systems requirements or logistics tenders can be scoped separately. Where the work requires specialist technical input, we agree who will provide it and how it will be managed.</p></div></section><section class="pk-section pk-tint"><div class="pk-wrap">
 <span class="pk-eyebrow">FAQ</span><h2>Common questions.</h2>
 <div class="faq-list">
 <div class="faq-item"><h3 class="faq-q">Where should I start if I am not sure which service is right?</h3><p class="faq-a">Start with a <a href="/book.html">free 20-minute diagnostic call</a>. If the decision is still unclear, the Warehouse Decision Review provides a focused assessment and recommendation. If you already have a clear brief, we can discuss a capacity and layout project or implementation support directly.</p></div>
@@ -442,26 +418,8 @@
 <div class="faq-item"><h3 class="faq-q">How are travel costs and additional work handled?</h3><p class="faq-a">Any travel costs and applicable VAT are confirmed in writing before you book. The proposal sets out the deliverables, meetings, site time, timetable and fee. Additional work is agreed separately before it begins.</p></div>
 <div class="faq-item"><h3 class="faq-q">Do you have any preferred software or system vendors?</h3><p class="faq-a">No. PainKiller doesn't earn referral fees, resell software, or have preferred vendor relationships of any kind. If a recommendation involves technology, it will be the technology that's right for the operation — not what pays a commission.</p></div>
 </div></div></section>
-<section class="pk-cta"><div class="pk-wrap"><h2>What do you need to decide about your warehouse?</h2><p>We will discuss the decision, the deadline and the support you need. If there is a suitable piece of work, you will receive a written scope and fee before committing.</p><div class="pk-actions"><a class="pk-button" href="https://calendly.com/sam-painkillerconsulting/30min" target="_blank" rel="noopener noreferrer">Discuss your project<span aria-hidden="true">→</span></a></div><p class="pk-small">Free 20-minute diagnostic call</p><p class="pk-small">Prefer email? <a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a></p></div></section></main>
+<section class="pk-cta"><div class="pk-wrap"><h2>What do you need to decide about your warehouse?</h2><p>We will discuss the decision, the deadline and the support you need. If there is a suitable piece of work, you will receive a written scope and fee before committing.</p><div class="pk-actions"><a class="pk-button" href="/book.html" target="_blank" rel="noopener noreferrer">Discuss your project<span aria-hidden="true">→</span></a></div><p class="pk-small">Free 20-minute diagnostic call</p><p class="pk-small">Prefer email? <a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a></p></div></section></main>
 
-<footer><div class="container">
-  <div class="footer-inner">
-    <div><div class="footer-logo">Pain<span>Killer</span> Consulting</div><p class="footer-tagline">Warehouse operations consultancy. UK-based.</p></div>
-    <nav class="footer-links">
-      <a href="services.html">Services</a>
-      <a href="audit.html">On-Site Audit</a>
-      <a href="scorecard.html">Scorecard</a>
-      <a href="results.html">Results</a>
-      <a href="tools.html">Tools</a>
-      <a href="about.html">About</a>
-      <a href="book.html">Book a Call</a>
-    </nav>
-    <div class="footer-contact"><a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a><br>0333 339 0617<br><a href="https://www.linkedin.com/company/painkillerconsulting" target="_blank">LinkedIn</a></div>
-  </div>
-  <div class="footer-bottom"><span>© 2025 PainKiller Consulting Ltd</span><div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a><button type="button" data-cookie-settings>Cookie settings</button></div></div>
-</div></footer>
-<script>
-  document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('open'));
-  document.getElementById('mobileClose').addEventListener('click',()=>document.getElementById('mobileMenu').classList.remove('open'));
-</script>
-</body></html>
+<footer class="pk-site-footer"><div class="pk-site-footer-inner"><div class="pk-site-footer-grid"><div><a href="/index.html" class="pk-site-logo">Pain<span>Killer</span> Consulting</a><p>Practical advice for warehouse capacity, layout and operational improvement.</p><div class="pk-site-contact"><a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a><a href="tel:+443333390617">0333 339 0617</a><a href="https://www.linkedin.com/company/painkillerconsulting" rel="noopener" target="_blank">LinkedIn</a></div></div><div><h2>Work with Sam</h2><nav class="pk-site-footer-links" aria-label="Company"><a href="/services.html">Services</a><a href="/results.html">Results</a><a href="/about.html">About</a><a href="/book.html">Discuss your project</a></nav></div><div><h2>Resources and support</h2><nav class="pk-site-footer-links" aria-label="Resources"><a href="/tools.html">All resources</a><a href="/blog/">Warehouse guides</a><a href="/tools.html#toolkit-signup">Free Operations Toolkit</a><a href="/retainer.html">Existing-client support</a><a href="/docksync.html">DockSync</a></nav></div></div><div class="pk-site-footer-bottom"><span>© 2026 PainKiller Consulting.</span><div class="pk-site-footer-legal"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/cookies.html">Cookies</a><button type="button" data-cookie-settings>Cookie settings</button></div></div></div></footer>
+
+<script src="/assets/navigation-review.js"></script></body></html>

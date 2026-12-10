@@ -158,7 +158,7 @@
     '.pkc-txt{flex:1 1 26rem;min-width:0;margin:0;font-size:.92rem;line-height:1.55;color:var(--ink-soft,#54514A)}',
     '.pkc-txt b{color:var(--ink,#1A1A18);font-weight:600}',
     '.pkc-txt a{color:var(--ink,#1A1A18);text-decoration:underline;text-underline-offset:2px}',
-    '.pkc-txt a:hover{color:var(--red,#B04334)}',
+    '.pkc-txt a:hover{color:var(--red,#c0392b)}',
     '.pkc-acts{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}',
     /* Accept and Reject are intentionally identical: equal prominence. */
     '.pkc-b{font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;border-radius:var(--radius,3px);',
@@ -167,7 +167,7 @@
     '.pkc-b:hover{background:#000}',
     '.pkc-link{font:inherit;font-size:.9rem;font-weight:500;cursor:pointer;background:none;border:0;',
       'color:var(--ink,#1A1A18);text-decoration:underline;text-underline-offset:3px;padding:.72rem .35rem}',
-    '.pkc-link:hover{color:var(--red,#B04334)}',
+    '.pkc-link:hover{color:var(--red,#c0392b)}',
     /* preference centre */
     '.pkc-ov{position:fixed;inset:0;z-index:2147483001;background:rgba(26,26,24,.5);',
       'display:flex;align-items:center;justify-content:center;padding:1rem}',
@@ -190,7 +190,7 @@
     '.pkc-sw span{position:absolute;inset:0;border-radius:999px;background:#C9C6BC;transition:background .18s;pointer-events:none}',
     '.pkc-sw span::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;',
       'background:#fff;transition:transform .18s;box-shadow:0 1px 3px rgba(0,0,0,.3)}',
-    '.pkc-sw input:checked + span{background:var(--red,#B04334)}',
+    '.pkc-sw input:checked + span{background:var(--red,#c0392b)}',
     '.pkc-sw input:checked + span::after{transform:translateX(20px)}',
     '.pkc-sw input:focus-visible + span{outline:2px solid var(--ink,#1A1A18);outline-offset:2px}',
     '.pkc-md-acts{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.5rem}',

@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script src="/consent.js"></script>
   <!-- Cookie consent. Must load before the Google tag. Sets the Consent Mode v2
        defaults itself. Same one line on every page. -->
-  <script src="/consent.js"></script>
+  
 
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Results — PainKiller Consulting</title>
@@ -12,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <style>
-    :root{--ink:#1A1A18;--ink-mid:#4A4A46;--ink-light:#8A8A84;--paper:#FAFAF7;--paper-mid:#F2F2ED;--paper-dark:#E8E8E2;--rule:#DDDDD6;--red:#C0392B;--red-light:#F5EAE9;--font-serif:'Playfair Display',Georgia,serif;--font-sans:'DM Sans',system-ui,sans-serif;}
+    :root{--ink:#1A1A18;--ink-mid:#4A4A46;--ink-light:#8A8A84;--paper:#FAFAF7;--paper-mid:#F2F2ED;--paper-dark:#E8E8E2;--rule:#DDDDD6;--red:#C0392B;--red-light:#f2f2ed;--font-serif:'Playfair Display',Georgia,serif;--font-sans:'DM Sans',system-ui,sans-serif;}
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     html{scroll-behavior:smooth;}
     body{background:var(--paper);color:var(--ink);font-family:var(--font-sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;}
@@ -87,7 +88,7 @@
     .track-card.featured{background:var(--ink);color:var(--paper);}
     .track-card.featured .track-employer{color:#888;}
     .track-card.featured .track-role{color:var(--paper);}
-    .track-card.featured .track-role em{color:#FFB8AC;}
+    .track-card.featured .track-role em{color:#fafaf7;}
     .track-card.featured .track-body{color:#999;}
     .track-card.featured .track-detail{color:#777;border-color:#2A2A28;}
     .track-employer{font-size:0.7rem;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--ink-light);margin-bottom:14px;}
@@ -99,7 +100,7 @@
     .methodology{padding:64px 0;background:var(--ink);color:var(--paper);}
     .methodology .label{color:#555;}
     .methodology .section-headline{color:var(--paper);margin-top:12px;margin-bottom:24px;}
-    .methodology .section-headline em{color:#FFB8AC;}
+    .methodology .section-headline em{color:#fafaf7;}
     .methodology p{font-size:0.95rem;color:#999;line-height:1.75;max-width:680px;margin-bottom:16px;}
 
     footer{padding:48px 0;border-top:1px solid var(--rule);}
@@ -138,65 +139,58 @@
       .stats-strip{grid-template-columns:1fr;}
       .stat-number{font-size:2.8rem;}
     }
+  
+    /* Results page: case shortcuts and service next steps. */
+    .results-shortcuts{padding:30px 0;border-bottom:1px solid var(--rule);background:var(--paper-mid)}
+    .results-shortcuts .label{margin-bottom:14px}
+    .results-jump-links{display:flex;flex-wrap:wrap;gap:12px 22px}
+    .results-jump-links a{font-size:.9rem;color:var(--ink);text-decoration:underline;text-underline-offset:.25em}
+    .case-study[id]{scroll-margin-top:90px}
+    .case-service-link{margin-top:30px;padding-top:20px;border-top:1px solid var(--rule)}
+    .case-service-link .btn-text{display:inline-block;line-height:1.6}
+    .case-outcome-summary{max-width:840px;margin:0 0 30px;color:var(--ink-mid);font-size:1rem;line-height:1.75}
+    @media(max-width:600px){.results-jump-links{flex-direction:column;gap:14px}.case-study[id]{scroll-margin-top:80px}}
   </style>
 
   <!-- Google tag (gtag.js) — Google Analytics 4 -->
-  <script src="/consent.js"></script><script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX1GJKW2W"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-6TX1GJKW2W');
-  </script>
+  
+  
+<link rel="stylesheet" href="/assets/navigation-review.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-6TX1GJKW2W"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-6TX1GJKW2W');</script>
 </head>
-<body>
-<div class="mobile-menu" id="mobileMenu">
-  <button class="mobile-close" id="mobileClose">✕</button>
-  <a href="index.html">Home</a>
-  <a href="services.html">Services</a>
-  <a href="audit.html">Audit</a>
-  <a href="scorecard.html">Scorecard</a>
-  <a href="results.html">Results</a>
-  <a href="tools.html">Tools</a>
-  <a href="about.html">About</a>
-  <a href="book.html">Book a Call</a>
-</div>
-<nav><div class="container"><div class="nav-inner">
-  <a href="index.html" class="nav-logo">Pain<span>Killer</span> Consulting</a>
-  <ul class="nav-links">
-    <li><a href="services.html">Services</a></li>
-    <li><a href="audit.html">Audit</a></li>
-    <li><a href="scorecard.html">Scorecard</a></li>
-    <li><a href="results.html" class="active">Results</a></li>
-    <li><a href="tools.html">Tools</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="book.html" class="nav-cta">Book Free Call</a></li>
-  </ul>
-  <button class="nav-hamburger" id="hamburger"><span></span><span></span><span></span></button>
-</div></div></nav>
+<body class="pk-shell">
+
+<a href="#pk-main-content" class="pk-site-skip">Skip to content</a><header class="pk-site-header"><div class="pk-site-header-inner"><a href="/index.html" class="pk-site-logo" aria-label="PainKiller Consulting home">Pain<span>Killer</span> Consulting</a><button class="pk-site-menu-button" id="pk-menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="pk-site-navigation"><span class="pk-menu-label">Menu</span><span class="pk-site-menu-icon" aria-hidden="true"><i></i><i></i><i></i></span></button><nav class="pk-site-nav" id="pk-site-navigation" aria-label="Main navigation"><a href="/services.html">Services</a><a href="/results.html" aria-current="page">Results</a><a href="/about.html">About</a><a href="/tools.html">Resources</a><a href="/book.html" class="pk-site-cta">Discuss your project</a></nav></div></header><div id="pk-main-content" tabindex="-1"></div>
 
 <div class="page-header">
   <div class="container">
     <p class="label">Results</p>
     <h1 class="section-headline">What this work has actually delivered.</h1>
-    <p>Five case studies from PainKiller engagements. Two are named with client permission; three are anonymised at client request. Backed by 10+ years of senior operational experience across UK retail distribution, aviation, and FMCG — including a consultancy role at Lidl GB Head Office.</p>
+    <p>Four examples of changes put into practice, followed by one example of estimated cost where recommendations were not implemented. Two clients are named with permission; three cases are anonymised. The career experience behind this work is set out separately below.</p>
   </div>
 </div>
 
+<div class="results-shortcuts"><div class="container">
+  <p class="label">Find a relevant example</p>
+  <div class="results-jump-links" role="navigation" aria-label="Case study shortcuts">
+    <a href="#maylr-intake">Intake and daily routines</a><a href="#overtime-reduction">Overtime</a><a href="#pick-rate">Picking and layout</a><a href="#goods-in-flow">Goods-in flow</a><a href="#print-post-estimate">Estimated cost of unresolved issues</a>
+  </div>
+</div></div>
+
 <div class="stats-strip">
-  <div class="stat-cell"><div class="stat-number">40%</div><div class="stat-label">Operational improvement</div><div class="stat-context">E-commerce fulfilment · Maylr</div></div>
+  <div class="stat-cell"><div class="stat-number">0</div><div class="stat-label">Outstanding intake backlog after implementation</div><div class="stat-context">E-commerce fulfilment · Maylr</div></div>
   <div class="stat-cell"><div class="stat-number">17%</div><div class="stat-label">Overtime reduction</div><div class="stat-context">Multi-shift · ~80 staff</div></div>
   <div class="stat-cell"><div class="stat-number">22%</div><div class="stat-label">Pick rate increase</div><div class="stat-context">Retail fulfilment</div></div>
   <div class="stat-cell"><div class="stat-number">28%</div><div class="stat-label">Faster goods-in to shelf</div><div class="stat-context">FMCG · high-throughput</div></div>
 </div>
 
 <!-- CASE 1 — MAYLR (named, success) -->
-<div class="case-study">
+<div class="case-study" id="maylr-intake">
   <div class="container">
     <div class="case-header">
       <div>
         <div class="case-number">Case Study 01 · Named client</div>
-        <h2 class="case-headline">Maylr <em>— from intake chaos to a perfect routine in weeks.</em></h2>
+        <h2 class="case-headline">Intake backlog cleared <em>without extra headcount or capital investment.</em></h2>
         <div class="case-meta">
           <span class="case-tag named">Maylr</span>
           <span class="case-tag">E-commerce fulfilment</span>
@@ -205,10 +199,11 @@
         </div>
       </div>
       <div class="case-result-badge">
-        <div class="case-result-number">40%</div>
-        <div class="case-result-label">Operational improvement post-audit · backlog reduced to zero</div>
+        <div class="case-result-number">0</div>
+        <div class="case-result-label">Outstanding intake backlog after implementation</div>
       </div>
     </div>
+    <p class="case-outcome-summary">Maylr cleared its intake backlog after introducing a structured intake process, a daily routine and clear zone allocation. No additional headcount or capital investment was required.</p>
     <div class="case-body">
       <div class="case-section">
         <div class="case-section-title">The Problem</div>
@@ -228,64 +223,20 @@
       <div class="case-section">
         <div class="case-section-title">What Changed</div>
         <p>Maylr implemented the specific recommendations delivered in the post-audit brief — a structured intake process, a defined daily routine, and clear zone allocation. The team didn't need more capacity; it needed a system to operate within.</p>
-        <p style="margin-top:12px;"><strong style="color:var(--ink);font-weight:600;">Within weeks of implementation, the backlog was reduced to zero and the operation reported a ~40% improvement across throughput and routine consistency.</strong> No additional headcount. No capital investment.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--ink);font-weight:600;">After implementation, the intake backlog was reduced to zero.</strong> No additional headcount. No capital investment.</p>
       </div>
     </div>
+    <p class="case-service-link"><a href="/transformation.html" class="btn-text">Explore Improvement &amp; Implementation →</a></p>
   </div>
 </div>
 
-<!-- CASE 2 — PRINT POST UK (named, the honest "didn't act" story) -->
-<div class="case-study alt-bg">
+<!-- CASE 2 — ANON (overtime reduction) -->
+<div class="case-study alt-bg" id="overtime-reduction">
   <div class="container">
     <div class="case-header">
       <div>
-        <div class="case-number">Case Study 02 · Named client · The cost of inaction</div>
-        <h2 class="case-headline">Print Post UK <em>— a clean-looking process bleeding £50k+ in six months.</em></h2>
-        <div class="case-meta">
-          <span class="case-tag named">Print Post UK · Harlow</span>
-          <span class="case-tag">Print fulfilment</span>
-          <span class="case-tag">Audit delivered</span>
-          <span class="case-tag">Findings not implemented</span>
-        </div>
-      </div>
-      <div class="case-result-badge">
-        <div class="case-result-number bleed">£50k</div>
-        <div class="case-result-label">Estimated cost of inaction in the six months following the audit</div>
-      </div>
-    </div>
-    <div class="case-body">
-      <div class="case-section">
-        <div class="case-section-title">The Problem</div>
-        <p>Print Post UK runs a fulfilment operation that <em>looked clean from the outside.</em> The floor was tidy, the team was experienced, the KPIs weren't catastrophic. But underneath that surface, the process was slow and structurally inefficient — and the cost of that was being absorbed quietly by the business, month after month.</p>
-        <p style="margin-top:12px;">The challenge wasn't visibility. It was complacency: the sense that because the operation wasn't on fire, nothing needed to change.</p>
-      </div>
-      <div class="case-section">
-        <div class="case-section-title">What the Audit Found</div>
-        <ul class="case-findings">
-          <li>Process steps were structurally too slow — but each step looked acceptable in isolation</li>
-          <li>Inefficiency was being absorbed by individual effort rather than fixed by process redesign</li>
-          <li>The "clean" appearance of the operation was masking sustained financial drag</li>
-          <li>Multiple quick wins identified — each individually small, cumulatively significant</li>
-          <li>No structural pressure or incentive internally to act on findings that didn't feel urgent</li>
-        </ul>
-      </div>
-      <div class="case-section">
-        <div class="case-section-title">What Didn't Change</div>
-        <p>The audit findings were delivered. The brief debrief took place. The recommendations were clear. <em>And then nothing changed.</em></p>
-        <p style="margin-top:12px;"><strong style="color:var(--ink);font-weight:600;">Six months later, a recalculation of the inefficiency identified at audit estimated more than £50,000 in cumulative operational losses</strong> — money that quietly left the business in the form of slow throughput, wasted effort, and the kind of process drag that nobody notices until somebody adds it up.</p>
-        <p style="margin-top:12px;font-style:italic;color:var(--ink);">The lesson, on this site, is honest: the audit identifies the problem. The value is realised when you act on it.</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- CASE 3 — ANON (overtime reduction) -->
-<div class="case-study">
-  <div class="container">
-    <div class="case-header">
-      <div>
-        <div class="case-number">Case Study 03 · Anonymised at client request</div>
-        <h2 class="case-headline">Overtime that wouldn't clear, regardless of headcount added.</h2>
+        <div class="case-number">Case Study 02 · Anonymised at client request</div>
+        <h2 class="case-headline">17% less overtime <em>within eight weeks.</em></h2>
         <div class="case-meta">
           <span class="case-tag">Multi-shift operation</span>
           <span class="case-tag">~80 warehouse staff</span>
@@ -297,6 +248,7 @@
         <div class="case-result-label">Overtime reduction in 8 weeks</div>
       </div>
     </div>
+    <p class="case-outcome-summary">Overtime fell by 17% within eight weeks after changes to shift handovers, work allocation and goods-out sequencing. No additional headcount was required.</p>
     <div class="case-body">
       <div class="case-section">
         <div class="case-section-title">The Problem</div>
@@ -318,16 +270,17 @@
         <p style="margin-top:12px;">Within eight weeks, overtime had reduced by 17%. No additional headcount was required. The site manager described the root cause as "obvious in hindsight but completely invisible from inside it."</p>
       </div>
     </div>
+    <p class="case-service-link"><a href="/audit.html" class="btn-text">Explore the Warehouse Decision Review →</a></p>
   </div>
 </div>
 
-<!-- CASE 4 — ANON (pick rate) -->
-<div class="case-study alt-bg">
+<!-- CASE 3 — ANON (pick rate) -->
+<div class="case-study" id="pick-rate">
   <div class="container">
     <div class="case-header">
       <div>
-        <div class="case-number">Case Study 04 · Anonymised at client request</div>
-        <h2 class="case-headline">A pick rate stuck at the same level for eighteen months despite multiple improvement attempts.</h2>
+        <div class="case-number">Case Study 03 · Anonymised at client request</div>
+        <h2 class="case-headline">22% higher pick rate <em>with the same headcount.</em></h2>
         <div class="case-meta">
           <span class="case-tag">E-commerce fulfilment</span>
           <span class="case-tag">Retail warehouse</span>
@@ -339,6 +292,7 @@
         <div class="case-result-label">Pick rate increase — same headcount</div>
       </div>
     </div>
+    <p class="case-outcome-summary">Pick rate increased by 22% within three weeks of reslotting the fastest-moving products, revising the pick path and giving equipment fixed locations. Headcount stayed the same.</p>
     <div class="case-body">
       <div class="case-section">
         <div class="case-section-title">The Problem</div>
@@ -360,16 +314,17 @@
         <p style="margin-top:12px;">Pick rate increased by 22% within three weeks of the changes — with exactly the same headcount. The training investment over the previous year had been addressing symptoms of a layout problem.</p>
       </div>
     </div>
+    <p class="case-service-link"><a href="/capacity-layout.html" class="btn-text">Explore Capacity &amp; Layout Planning →</a></p>
   </div>
 </div>
 
-<!-- CASE 5 — ANON (goods-in / FMCG) -->
-<div class="case-study">
+<!-- CASE 4 — ANON (goods-in / FMCG) -->
+<div class="case-study alt-bg" id="goods-in-flow">
   <div class="container">
     <div class="case-header">
       <div>
-        <div class="case-number">Case Study 05 · Anonymised at client request</div>
-        <h2 class="case-headline">A goods-in backlog creating drag across the whole operation.</h2>
+        <div class="case-number">Case Study 04 · Anonymised at client request</div>
+        <h2 class="case-headline">28% faster goods-in to shelf <em>within six weeks.</em></h2>
         <div class="case-meta">
           <span class="case-tag">FMCG</span>
           <span class="case-tag">High-throughput site</span>
@@ -381,6 +336,7 @@
         <div class="case-result-label">Faster goods-in to shelf in 6 weeks</div>
       </div>
     </div>
+    <p class="case-outcome-summary">Goods reached the shelf 28% faster within six weeks after changes to checking, putaway authorisation and dock sequencing. The planned investment in additional goods-in equipment was not required.</p>
     <div class="case-body">
       <div class="case-section">
         <div class="case-section-title">The Problem</div>
@@ -402,6 +358,54 @@
         <p style="margin-top:12px;">The capital investment in goods-in equipment was not required. Goods reached shelf 28% faster within six weeks. The site manager later noted the dock scheduling issue was identified but not fully resolved — they subsequently adopted a dock scheduling platform to address it completely.</p>
       </div>
     </div>
+    <p class="case-service-link"><a href="/transformation.html" class="btn-text">Explore Improvement &amp; Implementation →</a></p>
+  </div>
+</div>
+
+<!-- CASE 5 — PRINT POST UK (named, the honest "didn't act" story) -->
+<div class="case-study" id="print-post-estimate">
+  <div class="container">
+    <div class="case-header">
+      <div>
+        <div class="case-number">Case Study 05 · Named client · Estimated cost of unimplemented changes</div>
+        <h2 class="case-headline">Over £50,000 in estimated operational cost. <em>Print Post UK · six months without implementation.</em></h2>
+        <div class="case-meta">
+          <span class="case-tag named">Print Post UK · Harlow</span>
+          <span class="case-tag">Print fulfilment</span>
+          <span class="case-tag">Audit delivered</span>
+          <span class="case-tag">Findings not implemented</span>
+        </div>
+      </div>
+      <div class="case-result-badge">
+        <div class="case-result-number">£50k+</div>
+        <div class="case-result-label">Estimated operational cost over six months · not an achieved saving</div>
+      </div>
+    </div>
+    <p class="case-outcome-summary">A follow-up calculation estimated more than £50,000 in operational cost over six months while the recommendations remained unimplemented. This is an estimate of the identified inefficiencies, not a saving achieved by the client.</p>
+    <div class="case-body">
+      <div class="case-section">
+        <div class="case-section-title">The Problem</div>
+        <p>Print Post UK runs a fulfilment operation with a tidy floor and an experienced team. The review identified delays and inefficiencies within individual process steps that were not clear from the overall appearance of the operation.</p>
+        <p style="margin-top:12px;">The work focused on making those recurring delays visible and explaining their cumulative operational effect.</p>
+      </div>
+      <div class="case-section">
+        <div class="case-section-title">What the Audit Found</div>
+        <ul class="case-findings">
+          <li>Process steps were structurally too slow — but each step looked acceptable in isolation</li>
+          <li>Inefficiency was being absorbed by individual effort rather than fixed by process redesign</li>
+          <li>A tidy operation still contained recurring process delays and unnecessary effort</li>
+          <li>Multiple quick wins identified — each individually small, cumulatively significant</li>
+          <li>Recommended changes remained unimplemented during the period reviewed</li>
+        </ul>
+      </div>
+      <div class="case-section">
+        <div class="case-section-title">What happened afterwards</div>
+        <p>The findings and recommendations were delivered and discussed in a debrief. The recommendations were not implemented during the following six months.</p>
+        <p style="margin-top:12px;"><strong style="color:var(--ink);font-weight:600;">Six months later, a recalculation of the inefficiency identified at audit estimated more than £50,000 in cumulative operational cost.</strong> This was an estimate based on the identified inefficiencies, not a measured cash loss or a saving achieved through implementation.</p>
+        <p style="margin-top:12px;font-style:italic;color:var(--ink);">The example illustrates why a recommendation also needs an agreed owner, implementation plan and review of the outcome.</p>
+      </div>
+    </div>
+    <p class="case-service-link"><a href="/audit.html" class="btn-text">Explore the Warehouse Decision Review →</a></p>
   </div>
 </div>
 
@@ -451,42 +455,24 @@
     <p class="label">A note on these results</p>
     <h2 class="section-headline">On named clients, anonymisation, and honest results.</h2>
     <p><strong style="color:var(--paper);font-weight:600;">Maylr and Print Post UK</strong> are named with permission. The other three case studies are anonymised at client request — the sector, site size, and outcome figures are accurate; specific operational details have been described at a level that prevents identification. For qualifying enquiries, additional context can be provided under a brief NDA.</p>
-    <p><strong style="color:var(--paper);font-weight:600;">Print Post UK is included deliberately</strong> — to make clear that the value of an audit isn't the audit itself, it's whether the operator acts on it. The audit identifies what's wrong. The operator's willingness to change what they're doing determines whether it's worth more than the fee.</p>
-    <p>Results are not guaranteed to replicate. Every operation is different. What the audit does guarantee is that if savings aren't identified, you don't pay for the second instalment.</p>
+    <p><strong style="color:var(--paper);font-weight:600;">Print Post UK illustrates estimated cost, not an achieved saving.</strong> Its recommendations were not implemented during the period described. The estimate is presented separately from outcomes reported after changes were put into practice.</p>
+    <p>Results depend on the operation, the changes implemented and the evidence available. These examples do not guarantee a particular outcome. The Maylr outcome describes the intake backlog being cleared after implementation; it is not presented as a cash saving.</p>
   </div>
 </div>
 
-<section style="border-bottom:none; padding-bottom:104px;">
+<section class="results-cta" style="border-bottom:none; padding-bottom:104px;">
   <div class="container">
-    <p class="label">Get Started</p>
-    <h2 class="section-headline" style="margin-bottom:20px;">Find out what your operation is actually costing you.</h2>
-    <p style="font-size:1.05rem;color:var(--ink-mid);line-height:1.7;max-width:560px;margin-bottom:36px;">Two ways to start. Take the <a href="scorecard.html" style="color:var(--ink);border-bottom:1px solid var(--rule);">£99 Scorecard</a> for a structured 25-question self-diagnostic across six operational health domains — instant 10-page PDF report. Or book a free 20-minute diagnostic call to talk it through.</p>
+    <p class="label">Discuss your next step</p>
+    <h2 class="section-headline" style="margin-bottom:20px;">What do you need to decide about your warehouse?</h2>
+    <p style="font-size:1.05rem;color:var(--ink-mid);line-height:1.7;max-width:620px;margin-bottom:28px;">Tell us about the decision, the deadline and the support you need. We will discuss a sensible starting point and confirm the scope and fee before any work begins.</p>
     <div style="display:flex;gap:20px;flex-wrap:wrap;align-items:center;">
-      <a href="book.html" class="btn-primary">Book Free Diagnostic Call</a>
-      <a href="scorecard.html" class="btn-text">Or take the Scorecard — £99 →</a>
+      <a href="/book.html" class="btn-primary">Discuss your project</a>
+      <a href="/services.html" class="btn-text">Explore the services →</a>
     </div>
-    <p style="font-size:0.85rem;color:var(--ink-light);margin-top:24px;"><strong style="color:var(--ink-mid);font-weight:500;">Ready for the full audit?</strong> <a href="audit-booking.html" style="color:var(--ink-mid);border-bottom:1px solid var(--rule);">Submit a booking enquiry directly →</a></p>
+    <p style="font-size:0.85rem;color:var(--ink-mid);margin-top:14px;">Free 20-minute diagnostic call</p>
   </div>
 </section>
 
-<footer><div class="container">
-  <div class="footer-inner">
-    <div><div class="footer-logo">Pain<span>Killer</span> Consulting</div><p class="footer-tagline">Warehouse operations consultancy. UK-based.</p></div>
-    <nav class="footer-links">
-      <a href="services.html">Services</a>
-      <a href="audit.html">On-Site Audit</a>
-      <a href="scorecard.html">Scorecard</a>
-      <a href="results.html">Results</a>
-      <a href="tools.html">Tools</a>
-      <a href="about.html">About</a>
-      <a href="book.html">Book a Call</a>
-    </nav>
-    <div class="footer-contact"><a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a><br>0333 339 0617<br><a href="https://www.linkedin.com/company/painkillerconsulting" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-  </div>
-  <div class="footer-bottom"><span>© 2025 PainKiller Consulting Ltd</span><div class="footer-legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a><button type="button" data-cookie-settings>Cookie settings</button></div></div>
-</div></footer>
-<script>
-  document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('open'));
-  document.getElementById('mobileClose').addEventListener('click',()=>document.getElementById('mobileMenu').classList.remove('open'));
-</script>
-</body></html>
+<footer class="pk-site-footer"><div class="pk-site-footer-inner"><div class="pk-site-footer-grid"><div><a href="/index.html" class="pk-site-logo">Pain<span>Killer</span> Consulting</a><p>Practical advice for warehouse capacity, layout and operational improvement.</p><div class="pk-site-contact"><a href="mailto:info@painkillerconsulting.co.uk">info@painkillerconsulting.co.uk</a><a href="tel:+443333390617">0333 339 0617</a><a href="https://www.linkedin.com/company/painkillerconsulting" rel="noopener" target="_blank">LinkedIn</a></div></div><div><h2>Work with Sam</h2><nav class="pk-site-footer-links" aria-label="Company"><a href="/services.html">Services</a><a href="/results.html">Results</a><a href="/about.html">About</a><a href="/book.html">Discuss your project</a></nav></div><div><h2>Resources and support</h2><nav class="pk-site-footer-links" aria-label="Resources"><a href="/tools.html">All resources</a><a href="/blog/">Warehouse guides</a><a href="/tools.html#toolkit-signup">Free Operations Toolkit</a><a href="/retainer.html">Existing-client support</a><a href="/docksync.html">DockSync</a></nav></div></div><div class="pk-site-footer-bottom"><span>© 2026 PainKiller Consulting.</span><div class="pk-site-footer-legal"><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/cookies.html">Cookies</a><button type="button" data-cookie-settings>Cookie settings</button></div></div></div></footer>
+
+<script src="/assets/navigation-review.js"></script></body></html>

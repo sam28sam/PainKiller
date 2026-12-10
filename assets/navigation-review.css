@@ -1,0 +1,68 @@
+/* Shared PainKiller presentation for the unpublished review. */
+:root{--red:#c0392b;--paper:#fafaf7;--ink:#1a1a18;--ink-mid:#4a4a46;--rule:#ddddd6;--pk-red:#c0392b;--pk-paper:#fafaf7;--pk-muted:#686861;--font-serif:'Playfair Display',Georgia,serif;--font-sans:'DM Sans',system-ui,sans-serif}
+html{scroll-padding-top:100px}
+body{background:var(--paper);font-family:var(--font-sans);font-size:16px}
+.pk-site-header,.pk-site-footer{box-sizing:border-box;font-family:var(--font-sans);font-size:16px;color:var(--ink)}
+.pk-site-header *,.pk-site-footer *{box-sizing:border-box}
+.pk-site-header{position:sticky;top:0;z-index:150;background:rgba(250,250,247,.98);border-bottom:1px solid var(--rule);padding:0;backdrop-filter:blur(10px)}
+.pk-site-header-inner{max-width:1080px;margin:auto;padding:0 32px;min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.pk-site-logo{font-family:var(--font-serif);font-weight:700;font-size:1.15rem;line-height:1.2;letter-spacing:-.025em;text-decoration:none;white-space:nowrap;color:var(--ink);border:0}
+.pk-site-logo span{color:var(--red)}
+.pk-site-header .pk-site-nav{position:static;display:flex;align-items:center;gap:26px;padding:0;margin:0;border:0;background:transparent;backdrop-filter:none;box-shadow:none;line-height:1.4}
+.pk-site-nav>a{font-family:var(--font-sans);font-size:.875rem;font-weight:500;text-decoration:none;border:0;color:var(--ink-mid);padding:12px 0;white-space:nowrap;letter-spacing:0}
+.pk-site-nav>a:hover{color:var(--red)}
+.pk-site-nav>a[aria-current]{color:var(--ink);text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:8px}
+.pk-site-nav>a.pk-site-cta{background:var(--red);color:#fff;padding:14px 20px;font-weight:600;min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:1px solid var(--red)}
+.pk-site-nav>a.pk-site-cta:hover{background:#c0392b;border-color:#c0392b}
+.pk-site-menu-button{display:none;align-items:center;gap:9px;border:1px solid var(--rule);padding:10px 13px;min-height:44px;background:transparent;font:600 .875rem var(--font-sans);color:var(--ink);cursor:pointer}
+.pk-site-menu-icon{display:grid;gap:4px}.pk-site-menu-icon i{display:block;width:16px;height:1.5px;background:currentColor}
+.pk-site-header :focus-visible,.pk-site-footer :focus-visible,body a:focus-visible,body button:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+.pk-site-skip{position:fixed;left:18px;top:-100px;z-index:500;background:var(--ink);color:#fff;padding:12px 18px;text-decoration:none}
+.pk-site-skip:focus{top:12px}
+.pk-site-footer{padding:46px 0 25px;background:var(--paper);border-top:1px solid var(--rule);line-height:1.65}
+.pk-site-footer-inner{max-width:1080px;margin:auto;padding:0 32px}
+.pk-site-footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:45px}
+.pk-site-footer p{font-size:.875rem;color:var(--ink-mid);margin:15px 0 0;max-width:34ch;line-height:1.7}
+.pk-site-footer h2{font:600 .875rem var(--font-sans);margin:0 0 14px;letter-spacing:0;line-height:1.5;max-width:none}
+.pk-site-footer .pk-site-footer-links{position:static;display:grid;gap:9px;margin:0;padding:0;border:0;background:transparent;backdrop-filter:none}
+.pk-site-footer a{color:var(--ink-mid);font-size:.875rem;text-decoration:none;border:0}
+.pk-site-footer a:hover{text-decoration:underline;text-underline-offset:3px}
+.pk-site-footer .pk-site-logo{font-size:1.15rem;color:var(--ink);text-decoration:none}
+.pk-site-footer .pk-site-contact{margin-top:18px;display:grid;gap:7px}
+.pk-site-footer-bottom{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--rule);padding-top:23px;margin-top:34px;color:#686861;font-size:.8125rem}
+.pk-site-footer-legal{display:flex;gap:20px;flex-wrap:wrap}
+.pk-site-footer-legal a,.pk-site-footer-legal button{font:inherit;color:inherit}
+.pk-site-footer-legal button{border:0;background:none;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.pk-tool-context{max-width:1080px;margin:18px auto;padding:0 32px;font-size:.875rem;color:#686861}
+/* Consistent reading size and primary actions; existing page layouts are retained. */
+.pk-shell .label,.pk-shell .hero-eyebrow,.pk-shell .pk-eyebrow{font-size:.875rem;line-height:1.55}
+.pk-shell .step-body,.pk-shell .result-detail,.pk-shell .pk-card p,.pk-shell .pk-service-row p,.pk-shell .pk-card ul,.pk-shell .pk-block p{font-size:1rem;line-height:1.7}
+.pk-shell .pk-card .pk-price,.pk-shell .pk-service-row .pk-price{font-size:1.7rem}
+.pk-shell .pk-card .pk-small,.pk-shell .pk-service-row .pk-small,.pk-shell .pk-card .pk-card-support{font-size:.875rem;line-height:1.65}
+.pk-shell .pk-card-support strong,.pk-shell .pk-badge{font-size:.75rem}
+.pk-shell .pk-card-label{min-height:52px}
+.pk-shell .pk-section-intro{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.pk-shell .pk-section-intro>p{max-width:68ch;margin-top:0;font-size:1rem}
+.pk-shell .btn-primary,.pk-shell .calendly-btn,.pk-shell .cta-primary{background:var(--red);color:#fff;border-color:var(--red);font-size:1rem;min-height:48px;padding:14px 24px;display:inline-flex;align-items:center;justify-content:center;line-height:1.45}
+.pk-shell .btn-primary:hover,.pk-shell .calendly-btn:hover,.pk-shell .cta-primary:hover{background:#c0392b;color:#fff;border-color:#c0392b}
+.pk-shell .btn-primary::after{display:none}
+.pk-shell .final-cta{background:var(--red);color:#fff}
+.pk-shell .final-cta .label,.pk-shell .final-cta h2,.pk-shell .final-cta p,.pk-shell .final-cta a.btn-text{color:#fff}
+.pk-shell .final-cta .btn-primary{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.pk-shell .final-cta .btn-primary:hover{background:#e8e8e2}
+.pk-shell .final-cta a.btn-text{border-bottom-color:#ffffff90}
+.pk-shell .final-cta-note{margin-top:17px;font-size:.875rem}
+.pk-shell .step-title{font-size:1.2rem;line-height:1.4}
+.pk-shell .step-num{font-size:1.5rem}
+.pk-shell .services-offers .pk-card{min-width:0}
+.pk-shell .about-blockquote p{color:var(--ink-mid);font-size:1rem;line-height:1.75}
+@media(max-width:900px){.pk-site-header-inner{flex-wrap:wrap;gap:0;min-height:72px;padding-top:13px;padding-bottom:13px}.pk-site-menu-button{display:inline-flex}.pk-site-header .pk-site-nav{width:100%;flex-direction:column;align-items:stretch;gap:0;padding:15px 0 4px}.pk-nav-ready .pk-site-header .pk-site-nav:not(.is-open){display:none}.pk-site-nav>a{padding:13px 0;min-height:48px}.pk-site-nav>a.pk-site-cta{align-self:flex-start;margin-top:12px;min-width:205px}.pk-site-footer-grid{grid-template-columns:1.2fr 1fr;gap:32px}.pk-site-footer-grid>div:last-child{grid-column:1/-1}}
+@media(max-width:600px){.pk-site-header-inner,.pk-site-footer-inner{padding-left:22px;padding-right:22px}.pk-site-logo{font-size:1.05rem}.pk-site-footer-grid{grid-template-columns:1fr;gap:28px}.pk-site-footer-grid>div:last-child{grid-column:auto}.pk-site-footer-bottom{flex-direction:column}.pk-site-footer{padding-top:36px}.pk-shell .label,.pk-shell .hero-eyebrow,.pk-shell .pk-eyebrow{font-size:.8125rem}.pk-shell .services-offers .pk-card{padding:24px 22px}.pk-shell .pk-card h3{font-size:1.65rem}.pk-shell .hero-headline{overflow-wrap:normal}.pk-shell .step{padding:28px}.pk-shell .final-cta .btn-text{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pk-shell *{animation:none!important;transition:none!important}}
+.pk-toolkit-invite{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;margin-top:38px;padding:28px 30px;border:1px solid var(--rule);border-top:3px solid var(--red);background:var(--paper-mid,#f2f2ed)}
+.pk-toolkit-invite .pk-toolkit-label{font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:0 0 8px}
+.pk-toolkit-invite h3{font:600 1.5rem/1.3 var(--font-serif);margin:0 0 12px}
+.pk-toolkit-invite p{font-size:.9375rem;line-height:1.7;color:var(--ink-mid);max-width:65ch;margin:0}
+.pk-toolkit-invite .pk-toolkit-link{font:600 .9375rem/1.45 var(--font-sans);color:var(--red);border:1px solid var(--red);padding:14px 18px;display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap}
+.pk-toolkit-invite .pk-toolkit-link:hover{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:700px){.pk-toolkit-invite{grid-template-columns:1fr;padding:24px 22px;gap:22px}.pk-toolkit-invite .pk-toolkit-link{justify-self:start}}
